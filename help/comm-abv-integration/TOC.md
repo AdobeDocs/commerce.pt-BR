@@ -16,8 +16,8 @@ ht-degree: 3%
 - [Pré-requisitos](prerequisites.md)
 - Conectar seu catálogo {#connect}
   - [Escolher um caminho de conexão](connect-to-abv/overview.md)
-  - [Conectar um catálogo  [!DNL Adobe Commerce] ](connect-to-abv/cloud-on-prem.md)
-  - [Conectar um catálogo  [!DNL Adobe Commerce Optimizer] ](connect-to-abv/optimizer.md)
+  - [Conectar um catálogo  [!DNL Adobe Commerce] &#x200B;](connect-to-abv/cloud-on-prem.md)
+  - [Conectar um catálogo  [!DNL Adobe Commerce Optimizer] &#x200B;](connect-to-abv/optimizer.md)
   - Conectar um catálogo de comércio de terceiros {#third-party}
     - [Como a integração de terceiros funciona](connect-to-abv/third-party/overview.md)
     - [Preparar os dados do catálogo](connect-to-abv/third-party/prepare-catalog-data.md)
