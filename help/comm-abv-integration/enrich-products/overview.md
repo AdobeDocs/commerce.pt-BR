@@ -15,7 +15,7 @@ Depois de [conectar um catálogo de comércio](../connect-to-abv/overview.md), [
 | Oportunidade | O que faz | Para onde vão as alterações aprovadas |
 | --- | --- | --- |
 | [Enriquecimento do catálogo de produtos](enrich-product-catalog.md) | Sugere nomes e descrições de produtos mais claros, onde a cópia é fina, vaga ou inconsistente. | Seu catálogo. O destino depende da sua [origem do catálogo](../overview.md#supported-sources). |
-| [Enriquecimento da página de detalhes do produto](enrich-product-detail-pages.md) | Identifica os detalhes do produto que os agentes de IA não podem acessar na loja. | Servido para agentes de IA na borda da CDN por meio de [Otimizar na Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview). A loja voltada para o comprador permanece inalterada. |
+| [Enriquecimento da página de detalhes do produto](enrich-product-detail-pages.md) | Identifica os detalhes do produto que os agentes de IA não podem acessar na loja. | Servido para agentes de IA na borda da CDN por meio de [Otimizar na Edge](https://experienceleague.adobe.com/pt-br/docs/brand-visibility/using/resources/optimize-at-edge/overview). A loja voltada para o comprador permanece inalterada. |
 
 ## Abrir oportunidades no Commerce {#open-opportunities}
 
@@ -48,4 +48,4 @@ Uma sugestão de catálogo implantada é marcada como **[!UICONTROL Stale]** qua
 
 <!-- TBD (SME): Confirm which view Stale suggestions appear in, and whether Stale also applies to PDP enrichment. -->
 
-Para ver as etapas de revisão, implantação e reversão na interface [!DNL Adobe Brand Visibility], consulte a [[!DNL Adobe Brand Visibility] documentação de oportunidades](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog).
+Para ver as etapas de revisão, implantação e reversão na interface [!DNL Adobe Brand Visibility], consulte a [[!DNL Adobe Brand Visibility] documentação de oportunidades](https://experienceleague.adobe.com/pt-br/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog).
