@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 885ac15bc30ac9d9fe9ab416db7fdbfcad0ff026
+source-git-commit: 36290545f5b405f0ab8d0e75da8758a16047348d
 workflow-type: tm+mt
-source-wordcount: '265'
+source-wordcount: '288'
 ht-degree: 0%
 ---
 
@@ -59,6 +59,7 @@ Desenvolvedores, arquitetos, líderes técnicos, estrategistas de comércio e eq
 
 - [Crie uma plataforma de comércio para compradores e agentes de IA](agentic-commerce/architectural-foundations-agentic-commerce.md)—Saiba como atender pessoas e agentes de IA a partir de uma única fonte de verdade. O artigo aborda um catálogo criado para o raciocínio da máquina, o Protocolo de contexto de modelo (MCP) e os protocolos de comércio agêntrico aberto, e a telemetria que mostra como os agentes representam sua marca.
 - [Comércio agencial em 2027: cinco prioridades para líderes comerciais](agentic-commerce/five-priorities-commerce-leaders-2027.md)—Prepare-se para compras assistidas por IA com prioridades para dados de produtos, descoberta, infraestrutura, medição e experimentação.
+- [Descoberta de produtos em superfícies de IA](agentic-commerce/product-discovery-ai-surfaces.md)—Saiba como fatos de produtos acessíveis e conteúdo de catálogo focado no comprador ajudam os sistemas de IA a descobrir, entender e recomendar produtos.
 - [Melhore a descoberta de produtos com o Adobe Commerce Live Search](catalog-management/improve-product-discovery-live-search.md)—Saiba como usar insights de desempenho de pesquisa e pesquisa semântica para ajudar os compradores a encontrar produtos relevantes.
 
 Os artigos são adicionados a esta seção à medida que são publicados. Verifique as perspectivas de especialistas, as estratégias de implementação e as recomendações que você pode usar imediatamente.
