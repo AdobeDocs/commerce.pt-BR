@@ -18,10 +18,10 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: 885ac15bc30ac9d9fe9ab416db7fdbfcad0ff026
+source-git-commit: feccf96a0c3dff4ada64a0d95abb8cc14690a159
 workflow-type: tm+mt
-source-wordcount: '127'
-ht-degree: 3%
+source-wordcount: '134'
+ht-degree: 2%
 ---
 
 # Centro de informações Commerce {#information-center}
@@ -39,6 +39,7 @@ ht-degree: 3%
   - [Visão geral](guidance-and-insights/overview.md)
   - [Criar uma plataforma de comércio para compradores e agentes de IA](guidance-and-insights/agentic-commerce/architectural-foundations-agentic-commerce.md)
   - [Comércio agênico em 2027: cinco prioridades para líderes de comércio](guidance-and-insights/agentic-commerce/five-priorities-commerce-leaders-2027.md)
+  - [Descoberta de produtos em superfícies de IA](guidance-and-insights/agentic-commerce/product-discovery-ai-surfaces.md)
   - [Melhore a descoberta de produtos com o Adobe Commerce Live Search](guidance-and-insights/catalog-management/improve-product-discovery-live-search.md)
 - Arquitetura {#architecture}
   - [Visão geral](architecture-options/overview.md)
@@ -48,6 +49,7 @@ ht-degree: 3%
   - [Visão geral](migration-adoption/overview.md)
 - Guias de implementação {#implementation-guides}
   - [Visão geral](implementation-guides/overview.md)
+  - [Visão geral da integração do [!DNL Adobe Brand Visibility]](implementation-guides/comm-abv-integration-overview.md)
   - [Criar uma nova loja](implementation-guides/build-new-storefront.md)
   - [Modernizar uma vitrine existente](implementation-guides/modernize-storefront.md)
   - [Configurar pagamentos](implementation-guides/configure-payments.md)
