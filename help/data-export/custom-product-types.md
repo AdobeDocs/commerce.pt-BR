@@ -1,6 +1,6 @@
 ---
 title: Suporte para tipos de produtos personalizados na exportação de dados do catálogo SaaS
-description: Saiba como o módulo de ativação de catálogo MCP da Commerce Storefront permite que a Exportação de dados SaaS represente tipos de produtos de terceiros não reconhecidos e personalizados como produtos simples em dados de catálogo enviados para o Live Search e o Serviço de catálogo.
+description: Saiba como o módulo de ativação de catálogo do servidor MCP do Commerce Shopper permite que a Exportação de dados SaaS represente tipos de produtos de terceiros não reconhecidos e personalizados como produtos simples em dados de catálogo enviados para o Live Search e o Serviço de catálogo.
 role: Admin, Developer
 hide: true
 product_v2:
@@ -25,32 +25,34 @@ role_v2:
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: fd87417a494987f33009d386019d870b306dcf73
+source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
 workflow-type: tm+mt
-source-wordcount: '336'
+source-wordcount: '334'
 ht-degree: 0%
 ---
 # Suporte para tipos de produtos personalizados na exportação de dados do catálogo SaaS
 
 >[!IMPORTANT]
 >
->O suporte para tipos de produtos personalizados está atualmente no **Acesso antecipado** como parte do [!DNL Commerce Storefront MCP]. Este módulo é compatível com o Adobe Commerce versões 2.4.4 e mais recentes. Os requisitos de disponibilidade, empacotamento e instalação estão sujeitos a alterações antes da disponibilidade geral. Para solicitar um convite para este **Acesso antecipado**, envie um email para [commerceeap@adobe.com](mailto:commerceeap@adobe.com). A equipe do Adobe responderá com as próximas etapas e os requisitos de qualificação.
+>O suporte para tipos de produtos personalizados está disponível como parte do programa de Acesso Antecipado do [!DNL Commerce Shopper MCP Server] para o Adobe Commerce 2.4.4 e posterior. Os requisitos de disponibilidade, empacotamento e instalação podem mudar antes da disponibilidade geral.
+>
+>Para solicitar um convite para este programa de acesso antecipado, envie um email para [commerceeap@adobe.com](mailto:commerceeap@adobe.com). A Adobe responderá com os requisitos de qualificação e as próximas etapas.
 
 ## Visão geral
 
 A [!DNL SaaS Data Export] reconhece os tipos de produtos padrão da Adobe Commerce (simples, configurável, pacote e assim por diante) quando prepara dados de catálogo para os Serviços da Commerce conectados, como o [Live Search](../live-search/overview.md) e o [Serviço de Catálogo](../catalog-service/overview.md). Extensões de terceiros podem apresentar **tipos de produto personalizados** que [!DNL SaaS Data Export] não reconhece nativamente.
 
-O módulo de habilitação de catálogo MCP da Commerce Storefront permite que o [!DNL SaaS Data Export] represente esses tipos de produtos personalizados e não reconhecidos como **produtos simples** na carga do catálogo de saída, para que os compradores que usam o [!DNL Commerce Storefront MCP] possam detectá-los por meio de serviços com base em catálogo.
+O módulo de habilitação de catálogo do Servidor MCP do Commerce Shopper permite que o [!DNL SaaS Data Export] represente esses tipos de produtos personalizados e não reconhecidos como **produtos simples** na carga do catálogo de saída, para que os compradores que usam o [!DNL Commerce Shopper MCP Server] possam descobri-los por meio de serviços com base em catálogo.
 
 ## Escopo do comportamento
 
-- O módulo de ativação do catálogo MCP da Commerce Storefront não altera o tipo de produto armazenado no Adobe Commerce. Representar um tipo de produto personalizado como um produto simples se aplica somente aos dados de catálogo enviados para [!DNL Live Search] e [!DNL Catalog Service].
+- O módulo de ativação do catálogo do Commerce Shopper MCP Server não altera o tipo de produto armazenado no Adobe Commerce. Representar um tipo de produto personalizado de uma extensão de terceiros como um produto simples se aplica somente aos dados do catálogo enviados para [!DNL Live Search] e [!DNL Catalog Service].
 - Nenhuma configuração de Admin ou de tempo de execução é necessária. Os tipos do produto padrão continuam a ser exportados normalmente.
 - O módulo é direcionado aos tipos de produtos personalizados introduzidos por extensões de terceiros, não aos tipos de produtos padrão do Commerce.
 
 ## Instalar o módulo
 
-Para habilitar o módulo de habilitação de catálogo MCP do Commerce Storefront, execute o seguinte na linha de comando:
+Para habilitar o módulo de habilitação de catálogo do Commerce Shopper MCP Server, execute o seguinte na linha de comando:
 
 ```bash
 composer require magento/module-storefront-mcp-enablement --no-update
