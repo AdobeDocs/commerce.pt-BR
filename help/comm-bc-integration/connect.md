@@ -20,7 +20,7 @@ Conecte [!DNL Adobe Brand Concierge] ao Servidor MCP do Comprador [!DNL Adobe Co
 
 ## Pré-requisitos {#prerequisites}
 
-- Sua organização está provisionada para [!DNL Adobe Brand Concierge]. Para obter acesso, entre em contato com a equipe de conta da Adobe. Consulte a [[!DNL Adobe Brand Concierge] documentação](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home){target="_blank"}.
+- Sua organização está provisionada para [!DNL Adobe Brand Concierge]. Para obter acesso, entre em contato com a equipe de conta da Adobe. Consulte a [[!DNL Adobe Brand Concierge] documentação](https://experienceleague.adobe.com/pt-br/docs/brand-concierge/content/home){target="_blank"}.
 - Sua implantação do Commerce tem o [!DNL Catalog Service] e o [!DNL Live Search] configurados e atende aos [pré-requisitos de servidor MCP do consumidor](/help/shopper-mcp/prerequisites.md) restantes.
 - Você tem a ID do ambiente e a chave pública da API do Commerce Services Connector para o ambiente Commerce que deseja conectar. Um administrador do Commerce pode fornecer ambos. Consulte [Identificar seu ambiente](/help/shopper-mcp/connect.md#identify-environment).
 
@@ -99,4 +99,4 @@ Se a pesquisa não retornar resultados, confirme se [!DNL Live Search] está hab
 
 - [Visão geral da integração do [!DNL Adobe Brand Concierge]](overview.md)
 - [Visão geral do servidor MCP do consumidor](/help/shopper-mcp/overview.md)
-- [Documentação do [!DNL Adobe Brand Concierge]](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home)
+- [Documentação do [!DNL Adobe Brand Concierge]](https://experienceleague.adobe.com/pt-br/docs/brand-concierge/content/home)

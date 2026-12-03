@@ -135,4 +135,4 @@ O comércio eletrônico não está mais restrito a vitrines e resultados de pesq
 * [APIs do Commerce](../../apis/commerce-apis.md)
 * [Conectar-se ao Servidor MCP do Comprador](/help/shopper-mcp/connect.md)
 * [Visão geral da integração do [!DNL Adobe Brand Concierge]](/help/comm-bc-integration/overview.md)
-* [Lista de reprodução do Commerce Developer Agent](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent)—Assista a vídeos técnicos sobre como configurar e usar o Commerce Developer Agent.
+* [Lista de reprodução do Commerce Developer Agent](https://experienceleague.adobe.com/pt-br/playlists/commerce-developer-agent)—Assista a vídeos técnicos sobre como configurar e usar o Commerce Developer Agent.

@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # Configurar logon para uma loja Luma
 
-[!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."}
+[!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."}
 
 Em uma loja Luma, o comprador entra em uma página [!DNL Adobe Commerce], portanto, o logon usa a sessão de cliente [!DNL Adobe Commerce]:
 
