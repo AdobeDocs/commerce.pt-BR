@@ -18,9 +18,9 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
+source-git-commit: 312036f70c4caea47bcdaf89339a2ee3998aa6d3
 workflow-type: tm+mt
-source-wordcount: '140'
+source-wordcount: '142'
 ht-degree: 2%
 ---
 
@@ -30,6 +30,7 @@ ht-degree: 2%
 - Explorar plataformas e serviços da Commerce {#explore-platforms-and-services}
   - [Plataformas e serviços](portfolio/platform-and-services.md)
   - [Escolha uma opção do Commerce](portfolio/choose-commerce-option.md)
+  - [Commerce Agentic](portfolio/agentic-commerce.md)
   - [Operações gerenciadas](portfolio/managed-operations.md)
   - [Vitrines](storefronts/overview.md)
   - [Integração do AEM Assets para o Commerce](aem-assets/aem-assets-integration.md)
