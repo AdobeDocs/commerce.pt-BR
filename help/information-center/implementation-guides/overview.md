@@ -34,9 +34,9 @@ feature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: eaffbfd6845ab15100e2c4a8350c0dfa1f363668
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '90'
+source-wordcount: '96'
 ht-degree: 0%
 ---
 
@@ -45,6 +45,8 @@ ht-degree: 0%
 Esses guias abordam jornadas comuns de implementação que abrangem vários produtos e serviços da Adobe Commerce. Cada guia enquadra o problema e aponta para a documentação oficial para as etapas detalhadas.
 
 - [Criar uma nova loja](build-new-storefront.md)
+- [Visão geral do servidor MCP do consumidor](shopper-mcp-overview.md)
+- [Visão geral da integração do [!DNL Brand Concierge]](brand-concierge-integration-overview.md)
 - [Visão geral da integração do [!DNL Adobe Brand Visibility]](comm-abv-integration-overview.md)
 - [Modernizar uma vitrine existente](modernize-storefront.md)
 - [Configurar pagamentos](configure-payments.md)
