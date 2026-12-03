@@ -60,7 +60,7 @@ Para obter as ferramentas e dependências por trás de cada cenário, consulte a
 
 O vídeo a seguir mostra um assistente de demonstração de compras que usa o servidor MCP do Shopper para reunir a descoberta de produtos, o gerenciamento de carrinho e a finalização em uma única conversa.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492285)
+>[!VIDEO](https://video.tv.adobe.com/v/3492318?captions=por_br)
 
 ## Disponibilidade por implantação {#availability}
 
