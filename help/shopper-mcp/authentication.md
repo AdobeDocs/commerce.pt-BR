@@ -32,16 +32,16 @@ O fluxo usa a concessão de código de autorização OAuth 2.0 com PKCE (Chave d
 
 - Verifique se a implantação atende aos [pré-requisitos](prerequisites.md).
 - Certifique-se de que sua vitrine e sua instância do [!DNL Adobe Commerce] sejam servidas por HTTPS.
-- [!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."} [Instale o módulo de habilitação de Autenticação MCP do Shopper](authentication/install-module.md).
+- [!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."} [Instale o módulo de habilitação de Autenticação MCP do Shopper](authentication/install-module.md).
 - Certifique-se de que sua função de Administrador possa acessar as páginas MCP do consumidor. Funções com acesso a todos os recursos, como **[!UICONTROL Administrators]**, já têm acesso. As funções personalizadas não recebem os novos recursos automaticamente. Consulte [Permissões de administrador](#admin-permissions).
 
 ## Permissões de administrador {#admin-permissions}
 
-O MCP do consumidor adiciona um recurso **[!UICONTROL Agentic Commerce]** no nível superior da árvore de recursos de função. Para conceder a uma função personalizada, vá para **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**, abra a função e selecione os recursos na guia **[!UICONTROL Role Resources]**. Consulte [Funções do usuário](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/user-accounts/permissions-user-roles).
+O MCP do consumidor adiciona um recurso **[!UICONTROL Agentic Commerce]** no nível superior da árvore de recursos de função. Para conceder a uma função personalizada, vá para **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**, abra a função e selecione os recursos na guia **[!UICONTROL Role Resources]**. Consulte [Funções do usuário](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/user-accounts/permissions-user-roles).
 
 >[!NOTE]
 >
->[!BADGE Somente SaaS]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplicável somente a projetos do Adobe Commerce as a Cloud Service (infraestrutura SaaS gerenciada pela Adobe)."} Cada instância inclui funções padrão. **[!UICONTROL Administrators (Default)]** e **[!UICONTROL Integrations (Default)]** têm acesso a todos os recursos, incluindo **[!UICONTROL Agentic Commerce]**. **[!UICONTROL Developers (Default)]** e **[!UICONTROL Users (Default)]** não incluem os recursos **[!UICONTROL Agentic Commerce]**. Não é possível renomear ou excluir as funções padrão, mas você pode editar os recursos delas da mesma maneira. Antes de clicar em **[!UICONTROL Save Role]**, abra a guia **[!UICONTROL Role Info]** e clique em **[!UICONTROL Confirm Identity]** ao lado de **[!UICONTROL Verify Identity with Adobe IMS]**. A função não é salva até que sua identidade do Adobe seja verificada.
+>[!BADGE Somente SaaS]{type=Positive url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplicável somente a projetos do Adobe Commerce as a Cloud Service (infraestrutura SaaS gerenciada pela Adobe)."} Cada instância inclui funções padrão. **[!UICONTROL Administrators (Default)]** e **[!UICONTROL Integrations (Default)]** têm acesso a todos os recursos, incluindo **[!UICONTROL Agentic Commerce]**. **[!UICONTROL Developers (Default)]** e **[!UICONTROL Users (Default)]** não incluem os recursos **[!UICONTROL Agentic Commerce]**. Não é possível renomear ou excluir as funções padrão, mas você pode editar os recursos delas da mesma maneira. Antes de clicar em **[!UICONTROL Save Role]**, abra a guia **[!UICONTROL Role Info]** e clique em **[!UICONTROL Confirm Identity]** ao lado de **[!UICONTROL Verify Identity with Adobe IMS]**. A função não é salva até que sua identidade do Adobe seja verificada.
 
 | Recurso | Concede acesso a | ID do recurso |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ O servidor MCP do consumidor recebe a URL da vitrine e as URLs de política para
    | Campo | Descrição |
    | --- | --- |
    | **[!UICONTROL Storefront URL]** | Home page da loja onde os compradores continuam seu carrinho. |
-   | **[!UICONTROL Sign-in URL]** | Página da loja na qual os compradores fazem logon para vincular sua conta com um agente de IA. Consulte [Etapa 3](#sign-in-page). [!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."} O valor sugerido é a página de logon nativa (`customer/account/login`) ou `customer/login` quando o módulo CDN [!DNL Fastly] está configurado com uma ID de serviço e um token de API e o serviço [!DNL Fastly] é roteado para [!DNL Edge Delivery Services]. |
+   | **[!UICONTROL Sign-in URL]** | Página da loja na qual os compradores fazem logon para vincular sua conta com um agente de IA. Consulte [Etapa 3](#sign-in-page). [!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."} O valor sugerido é a página de logon nativa (`customer/account/login`) ou `customer/login` quando o módulo CDN [!DNL Fastly] está configurado com uma ID de serviço e um token de API e o serviço [!DNL Fastly] é roteado para [!DNL Edge Delivery Services]. |
    | **[!UICONTROL Privacy Policy URL]** | Página de política de privacidade da loja. |
    | **[!UICONTROL Terms of Service URL]** | Página de Termos de serviço da loja. |
 
@@ -140,11 +140,11 @@ Siga o guia da loja:
 | --- | --- |
 | Commerce Storefront ativado por [!DNL Edge Delivery Services] | [Preparar a página de entrada da Commerce Storefront](authentication/eds-storefront.md) |
 | Outra loja headless | [Preparar uma página de entrada da loja headless](authentication/headless-storefront.md) |
-| Loja Luma [!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."} | [Preparar a página de entrada da vitrine Luma](authentication/luma-storefront.md) |
+| Loja Luma [!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."} | [Preparar a página de entrada da vitrine Luma](authentication/luma-storefront.md) |
 
 ### Rotear os caminhos do OAuth 2.0 em [!DNL Fastly] {#fastly}
 
-[!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."}
+[!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."}
 
 Você pode definir o emissor do servidor de autorização em **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**. Se você deixar o campo em branco, o servidor usará o URL de base seguro da exibição de armazenamento.
 
@@ -183,8 +183,8 @@ O ambiente do Commerce Services Connector determina o registro: as chaves de pro
 
    | Implantação | URL de metadados |
    | --- | --- |
-   | [!DNL Adobe Commerce] na infraestrutura de nuvem ou somente no local [!BADGE PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."} | `https://<store-domain>/.well-known/oauth-authorization-server` |
-   | [!DNL Adobe Commerce as a Cloud Service] [!BADGE Somente SaaS]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplicável somente a projetos do Adobe Commerce as a Cloud Service (infraestrutura SaaS gerenciada pela Adobe)."} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
+   | [!DNL Adobe Commerce] na infraestrutura de nuvem ou somente no local [!BADGE PaaS]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."} | `https://<store-domain>/.well-known/oauth-authorization-server` |
+   | [!DNL Adobe Commerce as a Cloud Service] [!BADGE Somente SaaS]{type=Positive url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplicável somente a projetos do Adobe Commerce as a Cloud Service (infraestrutura SaaS gerenciada pela Adobe)."} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
 
    <!-- TBD (SME): Confirm the production public endpoint pattern for Adobe Commerce as a Cloud Service. -->
 
