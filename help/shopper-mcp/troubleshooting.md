@@ -4,9 +4,9 @@ description: Resolva problemas comuns de conexão do servidor MCP do consumidor,
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: ce5dee21a44fa9ef4c40256b3b60f0bbbfe24743
+source-git-commit: 8327f2d45cd404f4421e66a48fa8b05d74e328d4
 workflow-type: tm+mt
-source-wordcount: '301'
+source-wordcount: '324'
 ht-degree: 0%
 ---
 
@@ -24,6 +24,7 @@ Use essas verificações para resolver problemas comuns com conexões do Servido
 | Ferramenta de recomendações ausente | Confirme se [!DNL Product Recommendations] está habilitado para o locatário. |
 | Produtos ou dados de armazenamento incorretos | Verifique a ID de ambiente e os códigos de exibição do site, da loja e da loja. |
 | Falha na chamada de carrinho ou check-out | Confirme se a implantação é compatível com a ferramenta, se os valores de endereço ou carrinho necessários estão presentes e, quando aplicável, se `X-Magento-Admin-Endpoint` está definido. |
+| **[!UICONTROL OAuth 2.0 Clients]** ou **[!UICONTROL Shopper MCP]** ausente no menu Administrador | Conceda os recursos **[!UICONTROL Agentic Commerce]** à função do usuário. As funções personalizadas não as recebem automaticamente. Consulte [Permissões de administrador](authentication.md#admin-permissions). |
 | Ferramentas personalizadas ausentes em `tools/list` | Execute `php bin/onboard-custom-tools get` para confirmar o registro e `refresh` depois de implantar as alterações da ferramenta. Consulte [Registrar ferramentas personalizadas](custom-tools/register.md). |
 
 Para obter a lista completa de cabeçalhos, consulte [Conectar-se ao Servidor MCP do Shopper](connect.md#headers).
