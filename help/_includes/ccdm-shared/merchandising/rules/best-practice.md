@@ -1,7 +1,7 @@
 ---
-source-git-commit: e3be9274ca8db80d3559b24a5c8be36f5d61b2ba
+source-git-commit: d437ba8855e08e8bb0303b98bfa329b3416b2ca8
 workflow-type: tm+mt
-source-wordcount: '913'
+source-wordcount: '1178'
 ht-degree: 0%
 ---
 <!--
@@ -16,11 +16,11 @@ This includes related images in help/assets/ccdm-shared/.
 
 # Práticas recomendadas das regras de merchandising
 
-Para otimizar a conversão e a receita, implemente **regras de pesquisa** efetivas, uma **regra de listagem padrão** forte e **[regras de categoria](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#rule-types)**. Ajuste classificações usando dados de vendas, estoque, promoções e [classificação inteligente](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking).
+Para otimizar a conversão e a receita, implemente **regras de pesquisa** efetivas, uma **regra de pesquisa padrão** forte, uma **regra de categoria padrão** e **[regras de categoria direcionadas](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#rule-types)**. Ajuste classificações usando dados de vendas, estoque, promoções e [classificação inteligente](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking).
 
 Use as [regras de supressão de pesquisa](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules) somente quando as consultas do comprador correspondentes precisarem retornar zero produtos, e não quando os produtos precisarem de uma classificação diferente.
 
-É crucial estabelecer uma **regra padrão** bem-pensada. Sua [regra padrão](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/overview#default-rule) determina como os resultados da pesquisa são classificados inicialmente quando nenhuma regra de pesquisa mais específica se aplica, o que melhora a probabilidade de descoberta e compra. Analise-o regularmente para que ele acompanhe as necessidades e campanhas do comprador.
+É crucial estabelecer padrões bem planejados. Sua [regra de pesquisa padrão](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/overview#default-rule) determina como os resultados da pesquisa são classificados inicialmente quando nenhuma regra de pesquisa mais específica se aplica. Sua [regra de categoria padrão](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule) fornece classificação e merchandising para categorias sem uma regra específica. Revise ambas regularmente para que acompanhem as necessidades e campanhas dos compradores.
 
 ## Dicas para otimizar as regras de pesquisa
 
@@ -36,10 +36,20 @@ Use as [regras de supressão de pesquisa](https://experienceleague.adobe.com/pt-
 
 ## Dicas para regras de categoria
 
+- Comece com uma **regra de categoria padrão** para a estratégia compartilhada e crie regras específicas da categoria somente onde uma categoria precisar de um merchandising diferente. A regra específica substitui o padrão para essa categoria; ela não é adicionada a ela.
 - Use as [regras de categoria](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#rule-types) em **páginas de categoria** de tráfego alto ou margem alta, em que a ordem com curadoria é importante tanto quanto a pesquisa, por exemplo, coleções sazonais ou departamentos em destaque.
 - Alinhe a **classificação inteligente** (por exemplo, tendência, mais visualizada) com a forma como os compradores navegam nessa categoria; as páginas de categoria não usam o texto de consulta de pesquisa da mesma forma que as regras de pesquisa. Consulte [Classificação inteligente](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking). Para métodos inteligentes diferentes de **Nenhum**, use **[Aumento inteligente de classificação](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** e pré-visualização de categoria para ajustar a intensidade comportamental dessa regra de categoria.
 - Aplique o **pin**, **boost** e **bury** de forma consistente com o plano de campanha; lembre-se de que as posições manuais geralmente se aplicam somente quando o comprador usa a **classificação padrão** para a lista. Consulte [Classificação manual](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#manual-ranking).
 - Visualize no fluxo de regras da **categoria** no editor e valide na loja após a publicação, a mesma disciplina usada para o painel &quot;Testar sua regra&quot; na pesquisa.
+
+## Práticas recomendadas da regra de categoria padrão {#default-category-rule-best-practices}
+
+- Use a **[regra de categoria padrão](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)** para metas de merchandising amplas, como aumentar os produtos promovidos entre categorias, em vez de criar a mesma regra para cada categoria.
+- Escolha uma estratégia de classificação que faça sentido em diferentes sortimentos de categoria. Por exemplo, use **Mais visualizados** como uma linha de base e, em seguida, use uma regra específica de categoria para uma coleção sazonal que precisa de uma ordem com curadoria.
+- Inclua todas as ações necessárias em cada regra específica de categoria. As ações padrão não são herdadas: se o padrão impulsionar um produto promovido, mas uma categoria tiver sua própria regra, esse reforço não será aplicado lá, a menos que você também o configure na regra específica da categoria.
+- Não use uma seleção de categoria raiz como uma categoria &quot;catch-all&quot;. A regra de categoria padrão não requer seletor de categoria e não depende da exportação de categorias raiz do Adobe Commerce.
+- Dê ao padrão um nome descritivo, como `Default category - Most viewed`, para diferenciá-lo da regra de pesquisa padrão e das campanhas específicas da categoria.
+- Depois de publicar as alterações, verifique várias categorias sem regras específicas, bem como uma categoria com sua própria regra. Confirme se o padrão é aplicado somente onde desejado e se o merchandising específico da categoria existente não é alterado.
 
 ## Pesquisar práticas recomendadas de supressão e casos de uso {#search-suppression-best-practices}
 

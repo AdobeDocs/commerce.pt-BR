@@ -1,16 +1,16 @@
 ---
-source-git-commit: 3478e3f0162b553d03c4ac4f5b3000b8aabd8c66
+source-git-commit: ff83b664230fa36678279aca122f82b2dbbc7f2d
 workflow-type: tm+mt
-source-wordcount: '4826'
+source-wordcount: '5284'
 ht-degree: 0%
 ---
-Criar uma regra exige selecionar a exibição de catálogo à qual a regra se aplica, configurar a descrição e o tipo da regra (pesquisa, supressão de pesquisa, pesquisa padrão ou categoria), definir suas condições e classificação, quando aplicável, testar os resultados se uma visualização estiver disponível e publicar a regra. As regras de supressão de pesquisa não mostram uma visualização.
+Criar uma regra requer selecionar a exibição de catálogo à qual a regra se aplica, configurar a descrição e o tipo da regra (pesquisa, supressão de pesquisa, pesquisa padrão, categoria ou categoria padrão), definir suas condições e classificação quando aplicável, testar os resultados se uma visualização estiver disponível e publicar a regra. As regras de supressão de pesquisa não mostram uma visualização.
 
 ## Criar uma regra {#create-a-rule}
 
 1. No menu, vá para _Merchandising_ > **Regras de merchandising**.
-1. (Opcional) Selecione a exibição de catálogo na qual a regra se aplica usando a lista suspensa **Exibição de catálogo**.
-O escopo da regra criada é o da exibição selecionada (ou de todas as exibições de catálogo se **Todas as exibições** estiver selecionado). Consulte [Selecionar exibição de catálogo](workspace.md#select-catalog-view) para saber como funciona o escopo de exibição de catálogo.
+1. (Opcional) Select a exibição de catálogo na qual a regra se aplica usando a lista suspensa **Exibição de catálogo**.
+O escopo da regra criada é o da exibição selecionada (ou de todas as exibições de catálogo se **Todas as exibições** estiver selecionado). Consulte [exibição do catálogo do Select](workspace.md#select-catalog-view) para saber como funciona o escopo da exibição do catálogo.
 
 1. Clique em **[!UICONTROL Create rule]** para iniciar o editor de regras.
 
@@ -22,8 +22,9 @@ Cada tipo de regra tem um ícone de informações no editor com uma breve explic
 
 | Tipo de regra | Finalidade |
 | --- | --- |
-| **Regra de pesquisa padrão** | Classificação e merchandising padrão em listas de produtos quando não há mais pesquisa específica ou regra de categoria aplicável. Você só pode criar uma dessas regras; ela não pode conter condições. |
-| **Regra de categoria** | Aplica merchandising e classificação a uma única categoria, controlando o pedido do produto nessa página de categoria. |
+| **Regra de pesquisa padrão** | Classificação e merchandising padrão para pesquisa quando nenhuma regra de pesquisa mais específica se aplica. Você só pode criar uma dessas regras; ela não pode conter condições. |
+| **Regra de categoria padrão** | Aplica classificação e merchandising padrão a todas as categorias sem uma regra de categoria específica. É possível definir uma única regra de categoria padrão. Nenhum seletor de categoria ou condição de consulta de pesquisa é necessário. |
+| **Regra de categoria** | Aplica merchandising e classificação às categorias selecionadas, controlando o pedido do produto nessas páginas de categoria. Tem prioridade sobre a regra de categoria padrão sem combinar as duas regras. |
 | **Regra de pesquisa** | Aplica merchandising e classificação quando os compradores executam uma pesquisa que corresponde às condições de consulta da regra. |
 | **Pesquisar regra de supressão** | Impede que as consultas de pesquisa correspondentes retornem produtos, de modo que a loja exibe uma página de resultados de pesquisa com zero produtos. A visibilidade do produto por meio da navegação de categoria, páginas de merchandising, recomendações e URLs diretos do produto não é afetada. |
 
@@ -32,7 +33,7 @@ Na seção **Criar sua regra**, você define o nome da regra, o agendamento, o t
 1. No campo **[!UICONTROL Name]**, digite um nome para a regra. Todos os nomes de regras devem ser exclusivos.
 1. No campo **[!UICONTROL Description]**, insira uma descrição para a regra.
 1. No campo **[!UICONTROL Date range]**, especifique a data ou o intervalo de datas em que deseja que a regra fique ativa.
-1. Na seção **[!UICONTROL Rule applies to]**, selecione o [tipo de regra](#rule-types) que deseja usar.
+1. Na seção **[!UICONTROL Rule type & conditions]**, selecione o [tipo de regra](#rule-types) que deseja usar.
 
 >[!BEGINTABS]
 
@@ -42,7 +43,7 @@ Uma regra de pesquisa aplica lógica de merchandising e classificação quando o
 
 As condições são os requisitos para acionar um evento. Uma regra pode ter até dez condições e 25 eventos. Uma regra padrão não pode ter condições.
 
-![Selecionar Condição de Regra](/help/assets/ccdm-shared/rules/rule-set-condition.png){zoomable="yes"}
+![Condição de regra do Select](/help/assets/ccdm-shared/rules/rule-set-condition.png){zoomable="yes"}
 
 **Condição única**
 
@@ -65,7 +66,7 @@ Inicialmente, o painel de teste renderiza a consulta na caixa de pesquisa Condi�
 1. Para criar uma regra com várias condições, clique em **Adicionar condição**.
 Uma regra pode ter até dez condições. O operador lógico que junta duas condições se baseia na configuração *Correspondência* atual. Por padrão, *Correspondência* é `All` e o operador lógico é `AND`.
 
-1. Selecione a segunda condição e insira o texto de consulta necessário.
+1. Select a segunda condição e insira o texto de consulta necessário.
 
 1. Para alterar a lógica da regra, altere a configuração **Corresponder** para determinar com que proximidade os critérios de pesquisa do comprador devem corresponder à condição de consulta. Defina **Correspondência** para um dos seguintes:
 
@@ -87,8 +88,8 @@ Uma regra de supressão de pesquisa bloqueia resultados para consultas que corre
 >
 >Não é exibida uma visualização para regras de supressão de pesquisa. Revise as condições da consulta antes de publicar e verifique as pesquisas correspondentes e não correspondentes na loja depois que a regra se tornar ativa.
 
-1. Em **[!UICONTROL Rule applies to]**, selecione **Pesquisar regra de supressão**.
-1. Selecione uma condição de consulta e insira o texto a ser correspondido:
+1. Em **[!UICONTROL Rule type & conditions]**, selecione **Pesquisar regra de supressão**.
+1. Select uma condição de consulta e insira o texto a ser correspondido:
 
    | Condição | Quando a consulta estiver bloqueada | Exemplo |
    | --- | --- | --- |
@@ -105,9 +106,9 @@ Para obter o escopo e as interações com outras regras, consulte [Pesquisar reg
 
 As regras de categoria controlam como os produtos são ordenados em **páginas de categoria**. Combine **regras de categoria** com **classificações inteligentes** e **manuais** ações para preparar descobertas, executar promoções e alinhar páginas de categoria à sua estratégia.
 
-**Selecionar categorias**
+**Categorias de Select**
 
-Em **Categorias**, selecione uma ou mais categorias para a regra. As categorias selecionadas aparecem abaixo do controle para que você possa confirmar o escopo. Selecione categorias de uma das seguintes maneiras:
+Em **Categorias**, selecione uma ou mais categorias para a regra. As categorias selecionadas aparecem abaixo do controle para que você possa confirmar o escopo. Categorias de Select de qualquer uma das seguintes maneiras:
 
 - **Procurar na árvore de categorias**—Para carregar categorias secundárias imediatas, expanda uma categoria. Para navegar para um nível mais profundo, expanda a categoria filho. A árvore carrega um nível de cada vez.
 - **Pesquisar por nome de categoria** — Insira um nome de categoria no campo **Pesquisar e selecionar categorias**. Os resultados da pesquisa incluem nomes de categoria correspondentes em todo o catálogo, incluindo categorias fora da ramificação expandida no momento. A pesquisa não corresponde ao texto do caminho da categoria.
@@ -116,7 +117,7 @@ Quando várias categorias tiverem nomes semelhantes, use o caminho de categoria 
 
 >[!NOTE]
 >
->Expandir uma categoria carrega apenas suas categorias secundárias para navegação. Ela não seleciona a categoria ou aplica a regra às suas subcategorias. Selecione uma categoria para adicioná-la à regra. Para aplicar a regra às subcategorias de uma categoria, use **Aplicar às subcategorias** no menu de ação da categoria, descrito abaixo.
+>Expandir uma categoria carrega apenas suas categorias secundárias para navegação. Ela não seleciona a categoria ou aplica a regra às suas subcategorias. Select uma categoria para adicioná-la à regra. Para aplicar a regra às subcategorias de uma categoria, use **Aplicar às subcategorias** no menu de ação da categoria, descrito abaixo.
 
 >[!TIP]
 >
@@ -132,17 +133,45 @@ Quando várias categorias tiverem nomes semelhantes, use o caminho de categoria 
 
    ![Menu de Ação da Categoria](/help/assets/ccdm-shared/rules/category-action-menu.png){zoomable="yes"}
 
+>[!TAB Regra de categoria padrão]
+
+Uma regra de categoria padrão fornece lógica de classificação e merchandising para todas as categorias sem uma regra de categoria específica. Ao contrário de uma regra específica de categoria, ela não exibe um seletor de categoria. Não é necessário selecionar uma categoria raiz ou aplicar a regra a subcategorias.
+
+Em **[!UICONTROL Rule type & conditions]**, selecione **Regra de categoria padrão** e configure a classificação e a lógica de merchandising. Siga [Criar e gerenciar uma regra de categoria padrão](#default-category-rule) para publicar e verificar a regra.
+
+Somente uma regra se aplica por categoria. Uma regra de categoria explícita substitui a regra de categoria padrão para essa categoria; suas ações não são empilhadas com as ações da regra padrão.
+
 >[!ENDTABS]
+
+### Criar e gerenciar uma regra de categoria padrão {#default-category-rule}
+
+Use uma única **Regra de categoria padrão** para estabelecer uma estratégia de merchandising compartilhada sem manter uma regra para cada categoria. A dica de ferramenta de informações do tipo de regra diz: &quot;Aplica uma classificação padrão global e uma lógica de merchandising a todas as categorias quando nenhuma regra de categoria mais específica é correspondida&quot;.
+
+1. Abra **Merchandising** > **Regras de merchandising**.
+1. **Todas as exibições** do Select ou a **Exibição de catálogo** específica à qual a regra se aplica.
+1. Clique em **[!UICONTROL Create rule]**.
+1. Insira um **Nome** exclusivo e uma **Descrição** que identifique a regra como o padrão da categoria.
+1. Em **[!UICONTROL Rule type & conditions]**, selecione **Regra de categoria padrão**.
+
+   Nenhum seletor de categoria é exibido. A regra cobre automaticamente categorias sem uma regra de categoria específica; não é necessária nenhuma seleção ou exportação de categoria raiz.
+
+1. Configure a lógica de classificação e merchandising, como uma estratégia de [classificação inteligente](#intelligent-ranking) ou ações de [classificação manual](#manual-ranking) para impulsionar produtos entre categorias.
+1. Defina o **Intervalo de datas**, revise a configuração e clique em **Salvar e publicar**.
+1. Depois que a regra se tornar ativa, verifique uma categoria sem uma regra explícita e uma categoria com sua própria regra na loja. O primeiro usa a regra de categoria padrão, o segundo usa somente a regra específica da categoria. Aguarde até 15 minutos para que os resultados em cache sejam atualizados.
+
+Por exemplo, use a regra de categoria padrão para classificar os produtos por **Mais visualizados**, enquanto uma categoria sazonal usa sua própria regra para promover produtos de campanha. A categoria sazonal não recebe também a classificação da regra padrão ou as ações de merchandising.
+
+Para atualizar a regra de categoria padrão, localize-a no espaço de trabalho e selecione **Mais** (...) > **Editar**. Altere sua classificação, ações de merchandising ou detalhes e clique em **Salvar e publicar**. Edite o padrão existente em vez de criar outro. As regras específicas de categoria existentes e seu comportamento não são afetados.
 
 ### Criar e gerenciar regras de supressão de pesquisa {#search-suppression-rules}
 
 Use este fluxo de trabalho para bloquear termos de pesquisa sem alterar a visibilidade do produto em outro lugar na loja.
 
 1. Abra **Merchandising** > **Regras de merchandising**.
-1. Selecione **Todas as exibições** ou a **Exibição de catálogo** específica onde a restrição é necessária.
+1. **Todas as exibições** do Select ou a **Exibição de catálogo** específica onde a restrição é necessária.
 1. Clique em **[!UICONTROL Create rule]**.
 1. Insira um **Nome** exclusivo e uma **Descrição** que explique a restrição.
-1. Em **[!UICONTROL Rule applies to]**, selecione **Pesquisar regra de supressão**.
+1. Em **[!UICONTROL Rule type & conditions]**, selecione **Pesquisar regra de supressão**.
 1. Configurar **Consulta**, **Consulta contém**, **Consulta começa com** ou **Consulta termina com**, conforme descrito na guia **Regra de supressão de pesquisa** acima.
 1. Conclua as [etapas de agendamento e publicação](#schedule-publish-search-suppression).
 
@@ -167,14 +196,14 @@ O escopo de exibição do catálogo não pode ser alterado após a criação. Pa
 #### Ativar ou desativar uma regra de supressão de pesquisa
 
 1. No espaço de trabalho *Regras de merchandising*, localize a regra e abra **Mais** (...) menu.
-1. Selecione **Desabilitar Regra** para interromper a aplicação da restrição de pesquisa ou **Habilitar Regra** para aplicá-la de acordo com suas datas configuradas.
+1. Select **Desabilitar Regra** para interromper a aplicação da restrição de pesquisa ou **Habilitar Regra** para aplicá-la de acordo com suas datas configuradas.
 1. Confirme o status da regra no espaço de trabalho.
 
 A desativação de uma regra preserva sua configuração. Para alterar suas condições ou agendamento, edite e publique a regra. Consulte [Workspace de regras de merchandising](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/workspace) para obter detalhes.
 
 ### Classificação inteligente {#intelligent-ranking}
 
-A classificação inteligente solicita produtos usando **sinais comportamentais** e, quando aplicável, IA. Aplica-se a **regras de pesquisa**, **regras de pesquisa padrão** e **regras de categoria** (páginas de categoria). Para **pesquisas** do comprador, a classificação também pesa **relevância textual** para a consulta; as **páginas de categoria** não usam o texto da consulta da mesma maneira; o editor focaliza estratégias comportamentais.
+A classificação inteligente solicita produtos usando **sinais comportamentais** e, quando aplicável, IA. Aplica-se a **regras de pesquisa**, **regras de pesquisa padrão**, **regras de categoria** e a **regra de categoria padrão** (páginas de categoria). Para **pesquisas** do comprador, a classificação também pesa **relevância textual** para a consulta; as **páginas de categoria** não usam o texto da consulta da mesma maneira; o editor focaliza estratégias comportamentais.
 
 Os proprietários de lojas podem definir estratégias como as seguintes. Os rótulos exatos e as janelas de tempo correspondem ao editor de regras e diferem um pouco de acordo com o tipo de regra.
 
@@ -187,7 +216,7 @@ Os proprietários de lojas podem definir estratégias como as seguintes. Os rót
 - **Tendências** — Enfatiza a popularidade recente (para pesquisa, exibições de página nas últimas 72 horas para eventos em segundo plano e 24 horas para eventos em primeiro plano).
 - **Nenhum** — Para pesquisa e listagens padrão, os produtos são ordenados por **Relevância**. Para **regras de categoria**, o usa a ordem de merchandising padrão para a categoria quando você não escolhe outra estratégia inteligente.
 
-Selecione a estratégia para sua regra. O painel **[!UICONTROL Test your rule]** mostra os resultados esperados para regras orientadas por pesquisa; **regras de categoria** use a visualização de categoria.
+Select a estratégia para sua regra. O painel **[!UICONTROL Test your rule]** mostra os resultados esperados para regras orientadas por pesquisa; **regras de categoria** use a visualização de categoria.
 
 #### Sinais comportamentais para produtos e variantes configuráveis {#behavioral-signals-variants}
 
@@ -348,6 +377,8 @@ Uma única regra pode ter até 25 condições de atributo, o mesmo limite que os
 
 Para regras de supressão de pesquisa, siga [Agendar e publicar uma regra de supressão de pesquisa](#schedule-publish-search-suppression). Essas regras não mostram uma visualização.
 
+Para a regra de categoria padrão, siga [Criar e gerenciar uma regra de categoria padrão](#default-category-rule), incluindo a verificação em páginas de categoria com e sem uma regra específica.
+
 1. Examine os resultados da regra no painel de teste.
 1. Se a regra tiver várias consultas, teste cada uma que possa ser afetada pela regra.
 1. Ao concluir, clique em **Salvar e publicar**.
@@ -362,7 +393,7 @@ Para regras de supressão de pesquisa, siga [Agendar e publicar uma regra de sup
 
 ## Editar, exibir e excluir regras {#edit-view-and-delete-rules}
 
-Para atualizar as propriedades das regras existentes, siga estas instruções. Não é possível alterar a exibição de catálogo (escopo) de uma regra após sua criação; o escopo é definido quando você cria a regra. Consulte [Selecionar exibição de catálogo](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view).
+Para atualizar as propriedades das regras existentes, siga estas instruções. Não é possível alterar a exibição de catálogo (escopo) de uma regra após sua criação; o escopo é definido quando você cria a regra. Consulte [exibição do catálogo do Select](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view).
 
 ### Editar regra
 
@@ -441,7 +472,7 @@ Esta opção fornece uma maneira rápida de ver todos os parâmetros de regra, e
 | Campo | Descrição |
 | --- | --- |
 | Nome | O nome da regra. Rule names must be unique. |
-| Tipo de regra | **Regra de pesquisa padrão**, **Consulta** (condições de pesquisa específicas), **Regra de supressão de pesquisa** (blocos que correspondem a consultas) ou **Categoria** (páginas de categoria), dependendo da **Regra aplica-se a**. |
+| Tipo de regra | **Regra de pesquisa padrão**, **Regra de categoria padrão** (categorias sem uma regra específica), **Regra de pesquisa** (condições de pesquisa específicas), **Regra de supressão de pesquisa** (blocos que correspondem a consultas) ou **Regra de categoria** (páginas de categoria selecionadas), selecionadas em **Tipo de regra e condições**. |
 | Data inicial | A data de início da regra, se programada. |
 | Data final | A data final da regra, se programada. |
 | Descrição | Uma breve descrição da regra. |

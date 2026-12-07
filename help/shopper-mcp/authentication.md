@@ -4,10 +4,10 @@ description: Permitir que os compradores entrem na conta [!DNL Adobe Commerce] d
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 101782635db0c8b041b212ff5d6ad561b5a8e932
 workflow-type: tm+mt
-source-wordcount: '1212'
-ht-degree: 0%
+source-wordcount: '1527'
+ht-degree: 3%
 ---
 
 # Configurar autenticação do comprador
@@ -33,12 +33,36 @@ O fluxo usa a concessão de código de autorização OAuth 2.0 com PKCE (Chave d
 - Verifique se a implantação atende aos [pré-requisitos](prerequisites.md).
 - Certifique-se de que sua vitrine e sua instância do [!DNL Adobe Commerce] sejam servidas por HTTPS.
 - [!BADGE Somente PaaS]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."} [Instale o módulo de habilitação de Autenticação MCP do Shopper](authentication/install-module.md).
+- Certifique-se de que sua função de Administrador possa acessar as páginas MCP do consumidor. Funções com acesso a todos os recursos, como **[!UICONTROL Administrators]**, já têm acesso. As funções personalizadas não recebem os novos recursos automaticamente. Consulte [Permissões de administrador](#admin-permissions).
+
+## Permissões de administrador {#admin-permissions}
+
+O MCP do consumidor adiciona um recurso **[!UICONTROL Agentic Commerce]** no nível superior da árvore de recursos de função. Para conceder a uma função personalizada, vá para **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**, abra a função e selecione os recursos na guia **[!UICONTROL Role Resources]**. Consulte [Funções do usuário](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/user-accounts/permissions-user-roles).
+
+>[!NOTE]
+>
+>[!BADGE Somente SaaS]{type=Positive url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplicável somente a projetos do Adobe Commerce as a Cloud Service (infraestrutura SaaS gerenciada pela Adobe)."} Cada instância inclui funções padrão. **[!UICONTROL Administrators (Default)]** e **[!UICONTROL Integrations (Default)]** têm acesso a todos os recursos, incluindo **[!UICONTROL Agentic Commerce]**. **[!UICONTROL Developers (Default)]** e **[!UICONTROL Users (Default)]** não incluem os recursos **[!UICONTROL Agentic Commerce]**. Não é possível renomear ou excluir as funções padrão, mas você pode editar os recursos delas da mesma maneira. Antes de clicar em **[!UICONTROL Save Role]**, abra a guia **[!UICONTROL Role Info]** e clique em **[!UICONTROL Confirm Identity]** ao lado de **[!UICONTROL Verify Identity with Adobe IMS]**. A função não é salva até que sua identidade do Adobe seja verificada.
+
+| Recurso | Concede acesso a | ID do recurso |
+| --- | --- | --- |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | A página **[!UICONTROL OAuth 2.0 Clients]** | `AdobeCommerce_Oauth2Server::clients` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | A página **[!UICONTROL Shopper MCP]** e **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
+
+Para abrir as páginas de configuração, a função também precisa de **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**. Depois que você alterar uma função, os usuários dela deverão sair e entrar novamente.
+
+As páginas estão em menus diferentes, dependendo da interface do usuário do administrador:
+
+| Interface do administrador | Clientes do OAuth 2.0 | MCP do consumidor |
+| --- | --- | --- |
+| Interface do usuário do Unified Shell [!BADGE Somente SaaS]{type=Positive tooltip="Aplicável somente a projetos do Adobe Commerce as a Cloud Service e do Adobe Commerce Optimizer (infraestrutura SaaS gerenciada pela Adobe)."} | **[!UICONTROL System]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL System]** > **[!UICONTROL Shopper MCP]** |
+| Interface clássica | **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** |
 
 ## Etapa 1: Registrar um cliente OAuth 2.0 {#register-client}
 
 Um cliente OAuth 2.0 identifica o aplicativo que solicita acesso ao comprador.
 
-1. No Administrador do Commerce, vá para **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]**.
+1. No Administrador do Commerce, abra a página **[!UICONTROL OAuth 2.0 Clients]**. Consulte [Permissões de administrador](#admin-permissions) para obter o caminho do menu.
 
 1. Clique em **[!UICONTROL New Client]**.
 
@@ -139,7 +163,7 @@ Mantenha os cabeçalhos de cache que [!DNL Adobe Commerce] envia: as respostas d
 
 A Ativation registra sua loja com o servidor MCP do consumidor, para que os agentes de IA possam encontrar suas vitrines e entrar em seus compradores.
 
-1. No Administrador do Commerce, vá para **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]**.
+1. No Administrador do Commerce, abra a página **[!UICONTROL Shopper MCP]**. Consulte [Permissões de administrador](#admin-permissions) para obter o caminho do menu.
 
 1. Clique em **[!UICONTROL Activate]**.
 

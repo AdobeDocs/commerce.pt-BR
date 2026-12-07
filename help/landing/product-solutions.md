@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 0361b1e5a37dc34cedd49d78c3efe196d6b0d3ca
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 0%
 ---
 # Soluções de produtos da Adobe Commerce
@@ -41,7 +41,7 @@ A Adobe oferece várias soluções para atender aos requisitos de seu negócio d
 
 ## Medalhas
 
-As medalhas ajudam a identificar rapidamente se a documentação do Commerce encontrada por meio da navegação convencional do site ou de pesquisa na Internet é relevante para as soluções de produto da Commerce que você usa. Isso é particularmente importante quando o conteúdo se aplica somente a uma solução.
+As medalhas ajudam a identificar rapidamente a relevância da documentação da Commerce para a solução de produto específica. Esse sistema de selos é especialmente útil quando o conteúdo se aplica a apenas uma solução.
 
 Se um selo for exibido, significa que o conteúdo se aplica somente à solução especificada. Se nenhum emblema for exibido, significa que o conteúdo se aplica a todas as soluções da Adobe Commerce.
 
@@ -59,7 +59,7 @@ A tabela a seguir define os emblemas que são exibidos na documentação do Adob
 
 #### [!BADGE Somente SaaS]{type=Positive tooltip="Aplicável somente a projetos do Adobe Commerce as a Cloud Service e do Adobe Commerce Optimizer (infraestrutura SaaS gerenciada pela Adobe)."}
 
-Esta medalha identifica somente a documentação dos projetos do [Adobe Commerce as a Cloud Service](../cloud-service/overview.md) e do [Adobe Commerce Optimizer](../optimizer/overview.md). Esses projetos são hospedados em uma solução de software como um serviço (SaaS) totalmente gerenciada e nativa em nuvem, na qual a Adobe é responsável pela maioria dos aspectos operacionais, como atualizações contínuas, monitoramento de segurança e escalabilidade, para que os clientes possam se concentrar no comércio, e não na infraestrutura.
+Esta medalha identifica somente a documentação dos projetos do [Adobe Commerce as a Cloud Service](../cloud-service/overview.md) e do [Adobe Commerce Optimizer](../optimizer/overview.md). Esses projetos são executados em uma plataforma SaaS totalmente gerenciada, com o Adobe lidando com atualizações, segurança e escalabilidade para que os clientes possam se concentrar em seus negócios.
 
 #### [!BADGE Somente PaaS]{type=Informative tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."}
 
@@ -67,17 +67,21 @@ Este selo identifica a documentação relacionada ao [Adobe Commerce na nuvem](h
 
 >[!NOTE]
 >
->Salvo indicação contrária, isso também inclui projetos auto-hospedados com base no código de base do Magento Open Source.
+>A menos que indicado de outra forma, essa definição também inclui projetos auto-hospedados com base no código de base do Magento Open Source.
+
+#### [!BADGE Roteiro]{type=Neutral tooltip="Em breve"}
+
+Este selo identifica a documentação dos recursos que estão planejados para uma versão futura. Esses recursos estão atualmente em estágios de desenvolvimento ou planejamento e ainda não estão disponíveis para uso geral. O selo de roteiro ajuda os clientes a entender quais recursos estão por vir e planejar de acordo com implementações futuras.
 
 ### Regras
 
 Use essas regras para entender qual conteúdo se aplica a cada solução da Adobe Commerce:
 
-- **Selos de nível de página**: exibidos na parte superior de uma página (acima do título da página). Indica que _todos_ o conteúdo da página se aplica somente à solução especificada.
+- **Selos de nível de página**: esses selos são exibidos na parte superior de uma página (acima do título da página). Eles indicam que _todos_ o conteúdo da página se aplica somente à solução especificada.
 
-- **Selos de nível de seção**: exibidos imediatamente abaixo de todos os outros títulos em uma página (exceto o título da página). Indica que o conteúdo dessa seção se aplica somente à solução especificada.
+- **Selos de nível de seção**: esses selos são exibidos imediatamente abaixo de todos os outros títulos em uma página (exceto o título da página). Eles indicam que o conteúdo dessa seção se aplica somente à solução especificada.
 
-- **Medalhas embutidas**: exibidas em todos os elementos de página que não sejam de cabeçalho, como tabelas, parágrafos e listas. Indica que o conteúdo do elemento se aplica somente à solução especificada.
+- **Medalhas embutidas**: essas medalhas são exibidas em todos os elementos de página que não sejam de cabeçalho, como tabelas, parágrafos e listas. Eles indicam que o conteúdo desse elemento se aplica somente à solução especificada.
 
 >[!NOTE]
 >
