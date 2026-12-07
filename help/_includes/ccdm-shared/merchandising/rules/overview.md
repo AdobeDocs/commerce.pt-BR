@@ -12,7 +12,7 @@ Cada **regra de pesquisa** tem três componentes principais:
 - **Eventos** - As ações que ocorrem quando as condições são atendidas (classificação manual e eventos relacionados).
 - **Detalhes** - O nome da regra e o intervalo de tempo e a descrição opcionais.
 
-**As regras de categoria** usam **seleção de categoria** em vez das condições de consulta de pesquisa; a classificação inteligente e a classificação manual funcionam da mesma forma que para pesquisa, com diferenças chamadas em [Criar e Gerenciar Regras](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add).
+**As regras de categoria** usam **seleção de categoria** em vez das condições de consulta de pesquisa; a classificação inteligente e a classificação manual funcionam da mesma forma que para pesquisa, com diferenças chamadas em [Criar e Gerenciar Regras](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add).
 
 É possível combinar várias condições e ações para regras de pesquisa e regras de agendamento para ficarem ativas por um período. As regras de supressão de pesquisa usam condições de consulta para bloquear resultados em vez de classificar produtos. Use uma **regra de pesquisa padrão** para a classificação de pesquisa padrão e uma **[regra de categoria padrão](#default-category-rule)** para categorias sem uma regra de categoria específica.
 
@@ -20,7 +20,7 @@ Cada **regra de pesquisa** tem três componentes principais:
 
 As regras de supressão de pesquisa são um tipo de regra de merchandising que bloqueia os resultados para consultas correspondentes do comprador. Essas pesquisas não retornam produtos na loja. Depois que a regra se tornar ativa, verifique a apresentação sem resultados real da loja.
 
-Use a supressão de pesquisa para restrições de pesquisa normativa, restrições de marca ou termos específicos que não devem retornar resultados. Suporte a condições **A consulta é**, **a consulta contém**, **a consulta começa com** e **a consulta termina com**. Para obter etapas de configuração e gerenciamento, consulte [Criar e gerenciar regras de supressão de pesquisa](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). Para obter exemplos, consulte [Práticas recomendadas](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/best-practice#search-suppression-best-practices).
+Use a supressão de pesquisa para restrições de pesquisa normativa, restrições de marca ou termos específicos que não devem retornar resultados. Suporte a condições **A consulta é**, **a consulta contém**, **a consulta começa com** e **a consulta termina com**. Para obter etapas de configuração e gerenciamento, consulte [Criar e gerenciar regras de supressão de pesquisa](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). Para obter exemplos, consulte [Práticas recomendadas](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/best-practice#search-suppression-best-practices).
 
 A supressão de pesquisa afeta somente a experiência de pesquisa. Isso não altera a visibilidade do produto por meio da navegação de categoria, páginas de merchandising, recomendações ou URLs diretos do produto. Ele não substitui a visibilidade do produto em todo o catálogo nem os controles de acesso.
 
@@ -31,13 +31,13 @@ A supressão de pesquisa afeta somente a experiência de pesquisa. Isso não alt
 | Pesquisar regras | Para uma consulta correspondida por uma regra de supressão de pesquisa ativa, a loja exibe uma página de resultados de pesquisa com zero produtos. As ações de classificação em uma regra de pesquisa não substituem a supressão. As consultas que não estão bloqueadas continuam a usar as regras de merchandising aplicáveis. |
 | Regras de categoria | A navegação de categoria e o merchandising de categoria não são afetados pela supressão de pesquisa. Um produto pode permanecer visível em uma categoria mesmo quando uma consulta de pesquisa para ele estiver bloqueada. |
 | Regra de pesquisa padrão | A supressão de pesquisa bloqueia consultas correspondentes, enquanto a regra de pesquisa padrão define a classificação padrão e as exclusões de produtos. A classificação padrão não restaura os resultados de uma consulta bloqueada. |
-| Eventos de merchandising baseados em atributos | Esses eventos aplicam ações a produtos que correspondem às condições de atributo, conforme descrito em [Classificação de atributo](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#attribute-ranking). Em vez disso, a supressão de pesquisa bloqueia os resultados de uma consulta correspondente, independentemente de quais produtos seriam correspondentes. |
+| Eventos de merchandising baseados em atributos | Esses eventos aplicam ações a produtos que correspondem às condições de atributo, conforme descrito em [Classificação de atributo](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#attribute-ranking). Em vez disso, a supressão de pesquisa bloqueia os resultados de uma consulta correspondente, independentemente de quais produtos seriam correspondentes. |
 
 Os produtos excluídos pela **regra de pesquisa padrão**, por meio de exclusões manuais ou pelos **Eventos de Merchandising baseados em atributos** com uma ação **Ocultar**, também são excluídos das **sugestões de pesquisa e preenchimento automático**. Isso mantém as exclusões de produtos consistentes em toda a experiência de pesquisa e é separado do bloqueio de uma consulta com uma regra de supressão de pesquisa.
 
 ## Regras de categoria {#category-rules}
 
-As **Regras de categoria** controlam o pedido de produto em **páginas de categoria**. Selecione uma ou mais categorias e aplique classificação inteligente (por exemplo, mais visualizada, tendência) e ações manuais, como fixar, aumentar e atenuar. Elas não usam as condições de consulta de pesquisa. Para obter etapas de configuração, tipos de regras e como a classificação se aplica à categoria e à pesquisa, consulte [Criar e Gerenciar Regras](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add).
+As **Regras de categoria** controlam o pedido de produto em **páginas de categoria**. Selecione uma ou mais categorias e aplique classificação inteligente (por exemplo, mais visualizada, tendência) e ações manuais, como fixar, aumentar e atenuar. Elas não usam as condições de consulta de pesquisa. Para obter etapas de configuração, tipos de regras e como a classificação se aplica à categoria e à pesquisa, consulte [Criar e Gerenciar Regras](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add).
 
 ### Regra de categoria padrão {#default-category-rule}
 
@@ -45,7 +45,7 @@ Uma **Regra de categoria padrão** aplica a lógica de classificação e merchan
 
 Se uma categoria tiver uma regra de categoria explícita, essa regra terá prioridade. Somente uma regra se aplica por categoria: a regra de categoria padrão e uma regra específica de categoria não são empilhadas ou em cascata. As regras de categoria existentes mantêm seu comportamento.
 
-A regra de categoria padrão é separada da **regra de pesquisa padrão** e não requer a seleção ou exportação de uma categoria raiz do Adobe Commerce. Use-a para uma estratégia de categoria geral do catálogo, como impulsionar produtos entre categorias, ao mesmo tempo em que mantém regras específicas da categoria para exceções. Para obter instruções de instalação, consulte [Criar e gerenciar uma regra de categoria padrão](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule).
+A regra de categoria padrão é separada da **regra de pesquisa padrão** e não requer a seleção ou exportação de uma categoria raiz do Adobe Commerce. Use-a para uma estratégia de categoria geral do catálogo, como impulsionar produtos entre categorias, ao mesmo tempo em que mantém regras específicas da categoria para exceções. Para obter instruções de instalação, consulte [Criar e gerenciar uma regra de categoria padrão](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add#default-category-rule).
 
 ## Requisitos
 
@@ -82,7 +82,7 @@ Para páginas de categoria, use uma **[regra de categoria padrão](#default-cate
 
 ## Ordem de precedência com várias regras
 
-Esta seção explica como as regras de pesquisa de classificação se aplicam à consulta de um comprador e interagem entre si. A classificação de regra de pesquisa não substitui a supressão de pesquisa: quando uma regra de supressão ativa corresponde a uma consulta, a loja não retorna produtos para essa pesquisa. As regras de categoria usam precedência separada: uma regra de categoria explícita tem precedência sobre a regra de categoria padrão, e as duas regras não são combinadas. Consulte [Criar e Gerenciar Regras](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add) para obter detalhes sobre tipos de regras.
+Esta seção explica como as regras de pesquisa de classificação se aplicam à consulta de um comprador e interagem entre si. A classificação de regra de pesquisa não substitui a supressão de pesquisa: quando uma regra de supressão ativa corresponde a uma consulta, a loja não retorna produtos para essa pesquisa. As regras de categoria usam precedência separada: uma regra de categoria explícita tem precedência sobre a regra de categoria padrão, e as duas regras não são combinadas. Consulte [Criar e Gerenciar Regras](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/merchandising/rules/add) para obter detalhes sobre tipos de regras.
 
 Somente uma regra de pesquisa é aplicada a um termo de pesquisa de cada vez.
 Se várias regras forem consideradas aplicáveis a uma frase de pesquisa, todas elas serão aplicadas. Se houver uma colisão entre duas regras —`rule 1` que aumenta o sku1, mas `rule 2` oculta o mesmo SKU — então a regra aplicada mais recentemente (`rule 2`) tem prioridade.
