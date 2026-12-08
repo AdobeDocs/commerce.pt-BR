@@ -1,6 +1,6 @@
 ---
 title: Sincronizar dados com a exportação de dados SaaS
-description: Saiba como o  [!DNL SaaS Data Export]  coleta e sincroniza dados entre instâncias do Adobe Commerce e serviços conectados do Commerce.
+description: Saiba como o [!DNL SaaS Data Export] coleta e sincroniza dados entre instâncias do Adobe Commerce e serviços conectados do Commerce.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 2ca7c92a-fb52-4055-ae16-11e99b38d161
@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Data management
 source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
 workflow-type: tm+mt
-source-wordcount: 921
+source-wordcount: '922'
 ht-degree: 0%
-
 ---
-
 # Sincronizar dados com a exportação de dados SaaS
 
 Quando você instala um serviço do [!DNL Adobe Commerce] que requer exportação de dados, como Serviço de Catálogo, Live Search ou Recomendações de Produto, uma coleção de módulos de exportação de dados SaaS é instalada para gerenciar o processo de coleta e sincronização de dados.
