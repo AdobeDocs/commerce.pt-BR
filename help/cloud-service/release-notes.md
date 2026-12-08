@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 986d8fdf946b57e2dddef3d11cde569e7c57beb2
+source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
 workflow-type: tm+mt
-source-wordcount: '10925'
+source-wordcount: '11751'
 ht-degree: 0%
 ---
 # Notas de versão
@@ -82,7 +82,104 @@ Cada experiência de administrador tem seu próprio URL. Os links de instância 
 
 Saiba mais em [Administrador do Commerce na Experiência unificada da Adobe](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/start/admin/admin-unified-experience).
 
-## Dezembro de 2026 - versão #1 {#latest}
+## Dezembro de 2026 - versão #2 {#latest}
+
+[!BADGE Sandbox]{type=Caution tooltip="Os itens listados estão disponíveis atualmente apenas em ambientes de sandbox. A Adobe disponibiliza novas versões em ambientes de sandbox primeiro para fornecer tempo para testar alterações futuras antes que a versão esteja disponível em ambientes de produção."}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+Os itens a seguir serão lançados para ambientes de Produção em 8 de dezembro de 2026.
+
+>[!BEGINSHADEBOX]
+
+### Anexar arquivos do PDF a emails personalizados
+
+O ponto de extremidade REST [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) agora aceita uma matriz `attachments` opcional, que permite enviar arquivos, como um rótulo de retorno, com um email. <!-- ACCS-2224 -->
+
+1. Carregar o arquivo com os [pontos de extremidade de carregamento pré-assinados](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads), definindo `mediaResourceType` como `CUSTOM_EMAIL_ATTACHMENT`.
+1. Envie a `key` retornada pelo carregamento na matriz `attachments`, com uma `filename` opcional para mostrar ao destinatário.
+
+### Cancelar itens de pedido selecionados
+
+O novo ponto de extremidade REST `POST /V1/orders/:orderId/cancel-items` cancela os itens de pedido selecionados sem afetar o restante do pedido.<!-- ACCS-2379, ACCS-2380 -->
+
+O cancelamento de itens selecionados não anula pagamentos nem aciona webhooks de cancelamento de ordem inteira.
+
+### Identificar itens de carrinho não salvos em webhooks
+
+Os webhooks de coleta de totais e de cobrança de impostos indisponíveis agora usam as chaves de linha do carrinho adicionadas em [Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes) para que os aplicativos possam trabalhar com itens do carrinho antes de serem salvos:
+
+* As cargas de webhook do coletor de totais (descontos, taxas personalizadas e preços de item) incluem os `line_key` e `parent_line_key` de cada item do carrinho.
+* As linhas de produto em `oopQuote.items` da carga do webhook de cobrança de imposto incluem `line_key` do item de carrinho correspondente. <!-- CEXT-7102, ACCS-2275 -->
+* Em preço de item e respostas de desconto, consulte um item não salvo por seu `line_key`. Use `line_key` em vez de `item_id` em uma entrada `price_updates` ou chaves de linha de lista em `discount_item_id_array`.
+* Os itens do carrinho nas cargas de webhook coletor de totais fora de processo agora incluem `is_virtual`, que inclui itens que não foram salvos. <!-- ACCS-2383 -->
+
+### Listar cadeias de edição de pedidos de um cliente
+
+O novo objeto `Customer.order_chains` do GraphQL lista as cadeias de edição de pedidos de um cliente, um pedido original e cada pedido editado a partir dele, para a exibição de loja atual. As cadeias com a atividade mais recente são listadas primeiro. <!-- ACCS-2226, ACCS-2248 -->
+
+Para ativar esse recurso, entre em contato com o Gerente de sucesso do cliente da Adobe Commerce ou crie um tíquete de suporte.
+
+### Marcar taxas de remessa como indisponíveis
+
+Uma resposta de webhook `plugin.magento.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates` agora pode incluir um `error_message` para uma taxa. A vitrine mostra a operadora com a mensagem e `available: false`. As outras tarifas da operadora permanecem disponíveis. Para ocultar uma taxa sem uma mensagem, continue usando `remove: true`. <!-- ACCS-2359 -->
+
+### Reembolso de pagamentos fora do processo online
+
+Os métodos de pagamento fora do processo agora podem mostrar o botão **[!UICONTROL Refund Online]** quando você cria um aviso de crédito de uma fatura. Para mostrá-lo para um método de pagamento, adicione `{"key": "allow_online_refunds", "value": "true"}` ao `custom_config` do método de pagamento. <!-- ACCS-2200 -->
+
+O novo webhook `plugin.magento.out_of_process_payment_methods.api.refund_request.execute` síncrono envia detalhes de reembolso para o aplicativo de pagamento antes que o Commerce salve o memorando de crédito, incluindo se o reembolso está online ou offline. Seu aplicativo pode rejeitar o reembolso ou retornar um `comment` que a Commerce adiciona ao memorando de crédito como um comentário interno. Consulte [Reembolsos de pagamento fora do processo](https://developer.adobe.com/commerce/extensibility/webhooks/use-cases/oope-refunds).
+
+### Recuperar produtos comparados para criação de ordem de Administrador
+
+Os novos pontos de extremidade REST do Administrador retornam os produtos comparados de um cliente, para que uma página Criar pedido personalizada criada com o [!DNL Admin UI SDK] possa adicioná-los ao carrinho.
+
+* `GET /V1/customers/:customerId/compare-list/items` retorna os produtos na lista de comparação do cliente. <!-- ACCS-2331 -->
+
+* `GET /V1/customers/:customerId/recently-compared/items` retorna os produtos comparados recentemente pelo cliente. <!-- ACCS-2332 -->
+
+As mutações do GraphQL `createCompareList`, `addProductsToCompareList` e `assignCompareListToCustomer` agora registram produtos comparados recentemente para clientes conectados, de modo que esses produtos também aparecem no Pedido de criação de administrador. <!-- ACCS-2333 -->
+
+Este recurso exige que você [habilite os relatórios](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/config/general/reports). Navegue até [!UICONTROL Stores] > [!UICONTROL Configuration] > [!UICONTROL General] > [!UICONTROL Reports] > [!UICONTROL General Options] e verifique as seguintes configurações:
+
+* Configurar **[!UICONTROL Enable Reports]** para **[!UICONTROL Yes]**
+* Configurar **[!UICONTROL Enable "Add Product To Compare List" Report]** para **[!UICONTROL Yes]**
+
+### Definir datas de expiração para cupons individuais
+
+As regras de preço do carrinho que usam um cupom específico agora podem definir uma data de expiração para cada código de cupom. <!-- CCSAAS-5883 -->
+
+Para usar datas de expiração de cupom, ative **[!UICONTROL Use individual coupon expiration dates]** na regra de preço do carrinho. Esta opção está disponível para [!UICONTROL Specific Coupon] regras que não geram automaticamente códigos de cupom.
+
+### Melhorias e correções de erros
+
+Os seguintes aprimoramentos, otimizações e correções de erros selecionados estão incluídos nesta versão:
+
+* A API REST do Endereço da Empresa agora retorna `is_default` em `GET` respostas e a aceita quando você cria ou atualiza um endereço. <!-- USF-4552 -->
+
+* A mutação do GraphQL `addProductsToRequisitionList` agora confirma que a lista de requisições pertence ao cliente antes de adicionar produtos. <!-- CCSAAS-5854 -->
+
+* Correção de um problema em que a API REST da empresa B2B truncava nomes de empresas e endereços de rua ao retornar uma resposta bem-sucedida. Os nomes das empresas agora aceitam até 255 caracteres. <!-- CCSAAS-5581 -->
+
+* Correção de um problema em que mover uma categoria por meio da API REST retornava com êxito, mas não colocava a categoria na posição correta. <!-- ACCS-2203 -->
+
+* Correção de um problema em que erros de validação de endereço, incluindo erros retornados por webhooks de validação de endereço, eram substituídos por uma mensagem genérica &quot;Falha ao salvar endereço&quot;. <!-- CEXT-7068 -->
+
+* Correção de um problema em que `company.addresses.items.custom_attributes` retornava uma matriz vazia nas respostas do GraphQL. <!-- USF-4541 -->
+
+* Correção de um problema em que a função Usuário padrão para empresas recém-criadas não incluía permissão para exibir endereços de empresas. <!-- USF-4556 -->
+
+* Correção de um problema em que os clientes não podiam entrar após um usuário administrador terminar uma sessão de compra assistida pelo vendedor. <!-- USF-4160 -->
+
+* Correção de um problema em que os links de produtos em emails de alertas de preço e de backin-stock podiam usar a URL errada. <!-- ACCS-2347 -->
+
+* Correção de um problema em que a edição ou exclusão de um webhook no [!DNL Commerce Admin] poderia falhar. <!-- CEXT-6965 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## Dezembro de 2026 - versão #1
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 

@@ -3,9 +3,9 @@ title: Integrar catálogos Commerce com [!DNL Adobe Brand Visibility]
 description: Saiba como conectar um catálogo de comércio do Adobe Commerce, do Adobe Commerce Optimizer ou de terceiros ao [!DNL Adobe Brand Visibility] ajuda os assistentes de IA a encontrar, entender e recomendar seus produtos.
 role: Admin, User, Leader, Developer
 recommendations: noCatalog
-source-git-commit: 804a514d75227867c7f7b25fda62e8b67a35e732
+source-git-commit: 4f9e1817ded5ba83f55510996f1c05cfe5d2f3bd
 workflow-type: tm+mt
-source-wordcount: '536'
+source-wordcount: '482'
 ht-degree: 1%
 ---
 # Integrar catálogos de comércio com o [!DNL Adobe Brand Visibility]
@@ -23,6 +23,9 @@ Seu catálogo continua sendo a fonte da verdade. Revise e aprove cada sugestão 
 >[!NOTE]
 >
 >Este guia aborda o lado do Commerce na integração. Para obter informações gerais sobre [!DNL Adobe Brand Visibility], consulte a [[!DNL Adobe Brand Visibility] documentação](https://experienceleague.adobe.com/pt-br/docs/brand-visibility/using/home).
+
+
+![Visão geral da integração](./assets/data-flow-overview.png)
 
 ## Quem é este guia {#who-this-is-for}
 
@@ -49,15 +52,6 @@ A forma como o enriquecimento do **catálogo** aprovado chega ao seu catálogo d
 | [!DNL Adobe Commerce] na infraestrutura de nuvem ou no local, ou [!DNL Adobe Commerce as a Cloud Service] | Aplicado aos campos de produto no catálogo [!DNL Adobe Commerce]. Os usuários administradores podem substituir os valores enriquecidos. | [Conectar um [!DNL Adobe Commerce] catálogo](connect-to-abv/cloud-on-prem.md) |
 | [!DNL Adobe Commerce Optimizer] (incluindo headless) | Armazenado em [!DNL Adobe Commerce Optimizer] como uma camada de catálogo denominada [!DNL Adobe Brand Visibility]. O catálogo base permanece inalterado. | [Conectar um [!DNL Adobe Commerce Optimizer] catálogo](connect-to-abv/optimizer.md) |
 | Plataforma de comércio de terceiros, como [!DNL Salesforce B2C Commerce] ou [!DNL SAP Commerce] | Armazenado em [!DNL Adobe Commerce Optimizer] como uma camada. Sua integração de sync-back recupera os valores e os grava na plataforma. | [Como a integração de terceiros funciona](connect-to-abv/third-party/overview.md) |
-
-## Como os dados fluem {#data-flow}
-
-![Visão geral da integração](./assets/abv-integration-overview.png)
-
-| Direção | O que se move |
-| --- | --- |
-| **Catálogo externo para[!DNL Adobe Brand Visibility]** | Seu catálogo conectado fornece dados de produto e URL que [!DNL Adobe Brand Visibility] usa para gerar oportunidades e sugestões. |
-| **[!DNL Adobe Brand Visibility]para catálogo e vitrine** | O enriquecimento do catálogo aprovado é gravado conforme descrito em [Fontes de catálogo com suporte](#supported-sources). O enriquecimento aprovado do PDP é entregue aos agentes de IA na loja por meio da opção Otimizar na Edge. |
 
 ## Introdução {#get-started}
 
