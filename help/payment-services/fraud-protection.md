@@ -61,7 +61,7 @@ Comunique-se diretamente com Signifyd para integrar a extensão para uso com [!D
 Ao integrar com o Signifyd, você deve:
 
 1. Contate Signifyd para configurar uma nova conta.
-1. Por padrão, Signifyd é [](https://github.com/signifyd/magento2/blob/main/docs/RESTRICT-PAYMENTS.md) para garantir que Signifyd não acione outras opções de pagamento não compatíveis no momento. Se quiser restringir um método de pagamento específico, faça alterações.
+1. Por padrão, Signifyd é [&#128279;](https://github.com/signifyd/magento2/blob/main/docs/RESTRICT-PAYMENTS.md) para garantir que Signifyd não acione outras opções de pagamento não compatíveis no momento. Se quiser restringir um método de pagamento específico, faça alterações.
 1. Confirme com a Signifyd que o PayPal não rejeitará pedidos, por meio da configuração de proteção contra fraude do comerciante no PayPal, que pode ser aprovada pela Signifyd.
 1. Habilite a extensão Signifyd para ser compatível com [!DNL Payment Services]:
    * Ao usar [!DNL Payment Services] no modo _Live_, Signifyd deve estar no modo de Produção.
@@ -73,12 +73,12 @@ Como Signifyd executa alguma ação em seus pedidos, é necessário configurar a
 
 Estas opções de configuração não são compatíveis com os Serviços de pagamento e a integração com o Signifyd:
 
-* Quando [!DNL Payment Services] é configurado com a ação de pagamento _and_ de `Authorize`, Signifyd está no modo `PostAuth` com a opção _[!UICONTROL Decline Guarantees]_definida como **Criar memorando de crédito**.
+* Quando [!DNL Payment Services] é configurado com a ação de pagamento _and_ de `Authorize`, Signifyd está no modo `PostAuth` com a opção _[!UICONTROL Decline Guarantees]_&#x200B;definida como **Criar memorando de crédito**.
 
   Motivo: [!DNL Payment Services] cria uma transação de autorização que Signifyd então tenta reembolsar.
 
 
-* [!DNL Payment Services] está configurado com a ação de pagamento _de `Authorize and Capture` e_ Signifyd está no modo `PostAuth` com a opção _[!UICONTROL Decline Guarantees]_definida como **Cancelar ordem**.
+* [!DNL Payment Services] está configurado com a ação de pagamento _de `Authorize and Capture` e_ Signifyd está no modo `PostAuth` com a opção _[!UICONTROL Decline Guarantees]_&#x200B;definida como **Cancelar ordem**.
 
   Motivo: [!DNL Payment Services] cria uma transação de captura que Signifyd então tenta anular.
 
