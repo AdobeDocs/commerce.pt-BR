@@ -8,6 +8,12 @@ feature: Payments, Checkout, Data Import/Export, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,9 +31,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '167'
+source-wordcount: '166'
 ht-degree: 0%
 ---
 # Dados disponíveis
@@ -97,5 +103,5 @@ O `invoice_id` e `custom_id` são exibidos perto da parte inferior dos detalhes 
 
 Consulte a documentação das REST APIs do PayPal para obter mais informações:
 
-* [`purchase_unit`, no qual `custom_id` e `invoice_id` residem](https://developer.paypal.com/docs/api/orders/v2/#definition-purchase_unit)
-* [Mostrar detalhes do pedido](https://developer.paypal.com/docs/api/orders/v2/#orders_get)
+* [`purchase_unit`, no qual `custom_id` e `invoice_id` residem](https://developer.paypal.com/api/orders/v2/definitions/purchase_unit)
+* [Mostrar detalhes do pedido](https://developer.paypal.com/api/orders/v2/orders-get)

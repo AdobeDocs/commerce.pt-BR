@@ -1,6 +1,6 @@
 ---
 title: Relatórios
-description: Use o  [!DNL Payment Services] Relatório de transações no Administrador para revisar taxas de autorização, resultados de transação, códigos de resposta e tendências no Adobe Commerce em implantações de nuvem, locais e SaaS.
+description: Use o relatório de [!DNL Payment Services] Transações no Administrador para analisar taxas de autorização, resultados de transação, códigos de resposta e tendências do Adobe Commerce em implantações de nuvem, locais e SaaS.
 role: User
 level: Intermediate
 exl-id: dd1d80f9-5983-4181-91aa-971522eb56fa
@@ -8,6 +8,12 @@ TQID: https://experienceleague.adobe.com/G4EOSDBdBepDJG0HyuCcQlq3-megOqpOGzSbEEn
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: ba9e5be9-7de1-4f71-a5d2-baead0e425ee
     internal-label: Security
@@ -30,13 +36,11 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d0d0634283493f61faae94bebb9da1c8bd177e55
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: 1439
+source-wordcount: '1435'
 ht-degree: 0%
-
 ---
-
 # Relatórios
 
 O [!DNL Payment Services] for [!DNL Adobe Commerce] e [!DNL Magento Open Source] oferece relatórios abrangentes para você ter uma visão clara das transações, ordens e pagamentos da sua loja.
@@ -91,7 +95,7 @@ Você pode [baixar transações](#download-transactions) em um formato de arquiv
 >
 > O relatório de transações não incluirá nenhuma captura feita fora de [!DNL Payment Services].
 
-### Selecionar fonte de dados
+### Fonte de dados do Select
 
 Na exibição de relatório Transações, você pode selecionar a fonte de dados—**[!UICONTROL Live]** ou **[!UICONTROL Sandbox]**—para a qual deseja ver os resultados do relatório.
 
@@ -178,13 +182,13 @@ Os relatórios de transações incluem as seguintes informações.
 | [!UICONTROL PayPal Transaction ID] | A ID da transação fornecida pelo provedor de serviço de pagamento; contém apenas valores para transações bem-sucedidas e contém um traço para transações rejeitadas. Você pode clicar nessa ID para acessar a página de detalhes da transação do PayPal. |
 | [!UICONTROL Customer ID] | ID de cliente Commerce de um pedido<br> <br>Consulte o tópico [informações do cliente](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"} para obter mais informações. |
 | [!UICONTROL Transaction Date] | Carimbo de data e hora da transação |
-| [!UICONTROL Payment Method] | Tipo de pagamento usado para a transação com informações sobre a marca e o tipo de cartão. Consulte [tipos de cartão](https://developer.paypal.com/docs/api/orders/v2/#definition-card_type) para obter mais informações; disponível para Payment Services versões 1.6.0 e mais recentes |
+| [!UICONTROL Payment Method] | Tipo de pagamento usado para a transação com informações sobre a marca e o tipo de cartão. Consulte [tipos de cartão](https://developer.paypal.com/api/orders/v2/definitions/card_type) para obter mais informações; disponível para Payment Services versões 1.6.0 e mais recentes |
 | [!UICONTROL Payment Detail] | Fornece informações adicionais sobre o tipo de pagamento usado para a transação, quando disponível. |
 | [!UICONTROL Card Last Four] | Últimos quatro dígitos dos cartões de crédito ou débito usados na transação |
 | [!UICONTROL Result] | O resultado da transação—*[!UICONTROL OK]* (transação bem-sucedida), *[!UICONTROL Rejected by Payment Provider]* (rejeitada pelo PayPal), *[!UICONTROL Rejected by Bank]* (rejeitada pelo banco que emitiu o cartão) |
-| [!UICONTROL Response Code] | Código de erro que fornece o motivo da rejeição do banco ou do provedor de pagamento; consulte a lista de códigos e descrições de resposta possíveis para o [`Rejected by Bank` status](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response) e o [`Rejected by Payment Provider` status](https://developer.paypal.com/api/rest/reference/orders/v2/errors/). |
-| [!UICONTROL AVS Code] | Código do Serviço de Verificação de Endereço; as informações de resposta do processador para solicitações de pagamento. Consulte [lista de códigos e descrições possíveis](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response) para obter mais informações. |
-| [!UICONTROL CVV Code] | Código de valor de verificação de cartão para cartões de crédito e débito; consulte [lista de códigos e descrições possíveis](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response) para obter mais informações. |
+| [!UICONTROL Response Code] | Código de erro que fornece o motivo da rejeição do banco ou do provedor de pagamento; consulte a lista de códigos e descrições de resposta possíveis para o [`Rejected by Bank` status](https://developer.paypal.com/api/orders/v2/definitions/processor_response) e o [`Rejected by Payment Provider` status](https://developer.paypal.com/api/orders/v2/error-messages). |
+| [!UICONTROL AVS Code] | Código do Serviço de Verificação de Endereço; as informações de resposta do processador para solicitações de pagamento. Consulte [lista de códigos e descrições possíveis](https://developer.paypal.com/api/orders/v2/definitions/processor_response) para obter mais informações. |
+| [!UICONTROL CVV Code] | Código de valor de verificação de cartão para cartões de crédito e débito; consulte [lista de códigos e descrições possíveis](https://developer.paypal.com/api/orders/v2/definitions/processor_response) para obter mais informações. |
 | [!UICONTROL Amount] | Valor da ordem da transação |
 | [!UICONTROL Currency] | Moeda usada para a ordem na transação |
 | [!UICONTROL Type] | [Ação de pagamento](../payment-services/production.md#set-payment-services-as-payment-method) para a transação—`Authorize` ou `Authorize and Capture` |

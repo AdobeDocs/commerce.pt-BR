@@ -9,6 +9,12 @@ TQID: 'https://experienceleague.adobe.com/UUD0IiEiwh0sZKMkclOJtoC2bKYcmDN3WAWD16
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
     internal-label: Configuration
@@ -26,9 +32,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '533'
 ht-degree: 0%
 ---
 # Compatibilidade para [!DNL Payment Services]
@@ -45,7 +51,7 @@ Para usar o [!DNL Payment Services], será necessário conectar sua instância d
 
    >[!TIP]
    >
-   > Consulte nosso vídeo tutorial do [Adobe Commerce Services Connector](https://experienceleague.adobe.com/pt-br/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-commerce-services-connector) para obter mais informações.
+   > Consulte nosso vídeo tutorial do [Adobe Commerce Services Connector](https://experienceleague.adobe.com/pt-br/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector) para obter mais informações.
 
 1. Se você já tiver conectado sua instância, navegue até a página [integração](onboard.md) para obter as próximas etapas.
 
@@ -53,7 +59,11 @@ Para usar o [!DNL Payment Services], será necessário conectar sua instância d
 >
 > Todos os comerciantes qualificados para [!DNL Payment Services] podem usar **um espaço de dados de produção** e **dois espaços de dados de teste**.
 
-## Experiência [!DNL Payment Services] padrão vs. avançada
+## Compatibilidade com Hyvä
+
+Os módulos de compatibilidade estão disponíveis para Temas Hyvä e Check-out Hyvä em [!DNL Adobe Commerce] e [!DNL Magento Open Source]. Consulte [Requisitos de temas Hyvä](hyva-themes.md#requirements) e [Requisitos de check-out Hyvä](hyva-checkout.md#requirements) para obter as versões e os pré-requisitos compatíveis.
+
+## Experiência [!DNL Payment Services] padrão e avançada
 
 O [!DNL Payment Services] fornece opções de pagamento **Padrão** (Check-out Expresso) e **Avançado** (com suporte total) e fluxos de integração, dependendo do país em que você opera.
 
@@ -109,7 +119,7 @@ Botão ![verificar](assets/icon-check.png) pagar mais tarde
 
 ![verificação](assets/icon-check.png) (recursos de preços N2/N3 - Somente EUA)
 
-![check](assets/icon-check.png) Disponível em 37 países. Austrália, Áustria, Bélgica, Bulgária, Canadá, China, Chipre, República Tcheca, Dinamarca, Estônia, Finlândia, França, Alemanha, Grécia, Hong Kong, Hungria, Irlanda, Itália, Japão, Letônia, Liechtenstein, Lituânia, Luxemburgo, Malta, México, Países Baixos, Noruega, Polônia, Portugal, Romênia, Cingapura, Eslováquia, Eslovênia, Espanha, Suécia, Reino Unido, Estados Unidos. **Taxas negociadas disponíveis nos Estados Unidos (EUA), Canadá (CA), Austrália (AU), França (FR), Reino Unido (GB), Itália (IT), Países Baixos (NL), Alemanha (DE)**
+![check](assets/icon-check.png) Disponível em 37 países, incluindo Austrália, Áustria, Bélgica, Bulgária, Canadá, China, Chipre, República Tcheca, Dinamarca, Estônia, Finlândia, França, Alemanha, Grécia, Hong Kong, Hungria, Irlanda, Itália, Japão, Letônia, Liechtenstein, Lituânia, Luxemburgo, Malta, México, Países Baixos, Noruega, Polônia, Portugal, Romênia, Cingapura, Eslováquia, Eslovênia, Espanha, Suécia, Reino Unido, Estados Unidos. **Taxas negociadas disponíveis nos Estados Unidos (EUA), Canadá (CA), Austrália (AU), França (FR), Reino Unido (GB), Itália (IT), Países Baixos (NL), Alemanha (DE)**
 
 [![saiba mais](assets/learn-more-button.svg)](onboard.md)
 

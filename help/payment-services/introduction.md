@@ -9,6 +9,12 @@ TQID: 'https://experienceleague.adobe.com/0jiNXLUWzekxm4ajhgs0VLUCmVDMdn6OE1m07T
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: c1256247-af4b-46d8-9dca-0c654ecfa157
     internal-label: Order Management System
@@ -31,16 +37,16 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '338'
+source-wordcount: '323'
 ht-degree: 0%
 ---
 # Introdução ao [!DNL Payment Services]
 
 O [!DNL Payment Services] for Adobe Commerce e Magento Open Source é a sua solução de autoatendimento completa, incluindo testes de sandbox e uma configuração simples, para fornecer um processamento de pagamento robusto e seguro para os seus sites da Commerce.
 
-Seja você uma pequena empresa, uma empresa de médio porte ou uma grande empresa, essa solução de pagamentos ajuda a reduzir a sobrecarga operacional, aumentar a receita e fornecer ferramentas úteis para melhorar toda a experiência do comprador. O [!DNL Payment Services] está disponível pronto para uso com o [!DNL Adobe Commerce] desde a versão 2.4.7.
+Essa solução de pagamentos ajuda empresas de todos os portes a reduzir a sobrecarga operacional, aumentar a receita e melhorar a experiência do comprador. O [!DNL Payment Services] está disponível pré-instalado com o [!DNL Adobe Commerce] 2.4.7 e posterior.
 
 >[!BEGINSHADEBOX]
 
@@ -60,15 +66,17 @@ Os serviços de pagamento são:
 
 ## Recursos
 
-A demanda é alta por uma experiência Commerce de qualidade, e um processo de pagamentos integrado é essencial para atingi-la. [!DNL Payment Services] é o seu balcão central para check-out online, abrangendo tudo, desde liquidações e reembolsos até o pagamento. Ele fornece ferramentas poderosas para oferecer o insight e o controle necessários para criar a melhor jornada para seus compradores.
+A demanda é alta por uma experiência Commerce de qualidade, e um processo de pagamentos integrado é essencial para atingi-la. O [!DNL Payment Services] é a sua solução abrangente para check-out online, englobando tudo, desde liquidações e reembolsos até o pagamento. Ele fornece ferramentas poderosas para oferecer o insight e o controle necessários para criar a melhor jornada para seus compradores.
 
 [!DNL Payment Services] ofertas:
 
-1. **[Opções de pagamento](payments-options.md)**—Várias opções de pagamento, como campos de cartão de débito e cartão de crédito, carteiras digitais e produtos e serviços do PayPal para personalizar os métodos disponíveis para seus clientes de loja (ou várias lojas).
+1. **[Opções de pagamento](payments-options.md)**—Várias opções de pagamento, incluindo cartões de débito e crédito, carteiras digitais e PayPal, para personalizar os métodos de pagamento disponíveis para seus clientes.
 
 1. **Experiência eficiente de check-out**—Remova todas as barreiras para um check-out rápido e simples e crie clientes fiéis com o [compartimento de cartão](vaulting.md).
 
 1. **Fluxos de check-out personalizados** — Ofereça opções de check-out em vários estágios da jornada de comércio para reduzir o atrito durante o processo de compra e aumentar as taxas de conversão.
+
+1. **Compatibilidade com Hyvä** — Use [!DNL Payment Services] com [Temas Hyvä](hyva-themes.md) e [Check-out com Hyvä](hyva-checkout.md) por meio de módulos de compatibilidade dedicados.
 
 1. **[Compatibilidade headless com o GraphQL](https://developer.adobe.com/commerce/webapi/graphql/payment-services-extension/)** — os comerciantes têm alternativas às APIs da Web REST e SOAP para desenvolvimento de front-end.
 
@@ -76,4 +84,4 @@ A demanda é alta por uma experiência Commerce de qualidade, e um processo de p
 
 >[!NOTE]
 >
-> Alguns dos recursos mencionados aqui podem ainda não estar disponíveis em seu mercado. Consulte [Compatibilidade](compatibility.md#standard-vs-advanced-payment-services-experience) para obter mais informações.
+> Alguns recursos mencionados aqui podem ainda não estar disponíveis em seu mercado. Consulte [Compatibilidade](compatibility.md#standard-vs-advanced-payment-services-experience) para obter mais informações.

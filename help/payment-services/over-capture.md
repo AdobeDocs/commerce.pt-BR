@@ -4,7 +4,16 @@ description: Saiba mais sobre os requisitos de captura excessiva e a configuraç
 role: Admin, User
 level: Intermediate
 feature: Payments, Paas
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 0%
@@ -33,7 +42,7 @@ Antes de ativar a captura excessiva:
 
 1. Na barra lateral _Admin_, vá para **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. No painel esquerdo, expanda **[!UICONTROL Sales]** e escolha **[!UICONTROL Payment Methods]**.
-1. Selecione o site a ser configurado usando o seletor de escopo de loja.
+1. Select o site a ser configurado usando o seletor de escopo de loja.
 1. Expanda a seção _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
 1. Na seção _[!UICONTROL Payment Services]_, expanda a seção&#x200B;_[!UICONTROL General Configuration]_.
 1. Defina **[!UICONTROL Over Capture Enabled]** como `Yes`.
@@ -48,7 +57,7 @@ A captura excessiva ocorre durante o faturamento no Admin. O valor de captura so
 1. Abrir um pedido com um pagamento autorizado que ainda não foi capturado.
 1. Clique em **[!UICONTROL Invoice]**.
 1. No campo custom capture amount, insira o valor total a ser capturado. Por exemplo, se o valor autorizado for USD 100 e o encargo final acordado for USD 110, digite `110`, não `10`. O valor solicitado deve estar dentro do limite aprovado pelo PayPal.
-1. Selecione a captura online da fatura para solicitar o pagamento através do provedor de pagamento.
+1. captura online do Select para que a fatura solicite o pagamento através do provedor de pagamento.
 1. Revise a fatura e clique em **[!UICONTROL Submit Invoice]**.
 
 ### Capturar usando a API de fatura
