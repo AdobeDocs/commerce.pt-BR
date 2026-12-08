@@ -1,6 +1,6 @@
 ---
 title: Sincronizar dados com a exportação de dados SaaS
-description: Saiba como o  [!DNL SaaS Data Export]  coleta e sincroniza dados entre instâncias do Adobe Commerce e serviços conectados do Commerce.
+description: Saiba como o [!DNL SaaS Data Export] coleta e sincroniza dados entre instâncias do Adobe Commerce e serviços conectados do Commerce.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 2ca7c92a-fb52-4055-ae16-11e99b38d161
@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Data management
 source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
 workflow-type: tm+mt
-source-wordcount: 921
+source-wordcount: '922'
 ht-degree: 0%
-
 ---
-
 # Sincronizar dados com a exportação de dados SaaS
 
 Quando você instala um serviço do [!DNL Adobe Commerce] que requer exportação de dados, como Serviço de Catálogo, Live Search ou Recomendações de Produto, uma coleção de módulos de exportação de dados SaaS é instalada para gerenciar o processo de coleta e sincronização de dados.
@@ -99,7 +97,7 @@ Depois de conectar uma instância do Adobe Commerce ao Commerce Service, execute
 Com a sincronização parcial, a exportação de dados SaaS envia automaticamente as atualizações do aplicativo Commerce, como alterações de nome de produto ou atualizações de preço, para os serviços de comércio conectados.
 Para que a sincronização parcial funcione, o aplicativo Commerce requer a seguinte configuração:
 
-- [O agendamento de tarefas é habilitado através de trabalhos cron](https://experienceleague.adobe.com/pt-br/docs/commerce-operations/installation-guide/next-steps/configuration)
+- [O agendamento de tarefas é habilitado através de trabalhos cron](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/next-steps/configuration)
 - Todos os indexadores de exportação de dados SaaS estão configurados no modo `Update by Schedule`.
 
 ### Repetir sincronização de itens com falha {#retry-failed-items-sync}
@@ -132,7 +130,7 @@ Os itens de feed são enviados como lotes JSON autenticados compactados com gzip
 
 Além de falhas de nível HTTP, erros de nível de aplicativo, como falhas de processamento local ou interrupções de rede, também são agendados para repetição automática pelos trabalhos cron `*_resend_failed_items`.
 
-Monitorar status por feed da página [[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) no Administrador do Commerce.
+Monitorar status por feed da página [[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) no Administrador do Commerce.
 
 >[!MORELIKETHIS]
 >
