@@ -8,6 +8,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -29,9 +35,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '778'
+source-wordcount: '774'
 ht-degree: 0%
 ---
 # Configurar o teste de sandbox
@@ -52,8 +58,8 @@ Para concluir a integração da sandbox:
 
       Se você criou uma conta de sandbox do PayPal durante o processo de integração do PayPal com sandbox, deverá [redefinir sua sandbox de integração](#reset-your-sandbox-account), pois, ou não poderá verificar seu email.
 
-   1. Selecione **[!UICONTROL Business]** como o Tipo de Conta e clique em **[!UICONTROL Create]**.
-   1. Na seção _[!UICONTROL Sandbox Accounts]_, clique nos três pontos na coluna&#x200B;_[!UICONTROL Manage accounts]_ para a conta de sandbox que você criou.
+   1. Select **[!UICONTROL Business]** como o Tipo de Conta e clique em **[!UICONTROL Create]**.
+   1. Na seção _[!UICONTROL Sandbox Accounts]_, clique nos três pontos na coluna_[!UICONTROL Manage accounts]_ para a conta de sandbox que você criou.
    1. Clique em **[!UICONTROL View/edit account]**.
 
       ![PayPal - Exibir/editar conta de sandbox](assets/onboarding-viewedit-sandbox.png){width="300" zoomable="yes"}
@@ -91,12 +97,12 @@ Se você criou uma conta de sandbox do PayPal durante o processo de integração
 
 Para redefinir sua conta de sandbox:
 
-1. Clique em **[!UICONTROL Reset sandbox]**. [Criar uma conta de sandbox comercial do PayPal](https://developer.paypal.com/docs/api-basics/sandbox/accounts/#create-a-business-sandbox-account).
+1. Clique em **[!UICONTROL Reset sandbox]**. [Criar uma conta de sandbox comercial do PayPal](https://developer.paypal.com/sandbox-testing/accounts#create-a-sandbox-account).
 1. Clique em **[!UICONTROL Sandbox onboarding]** e conclua o próximo conjunto de etapas.
 
 ## Habilitar número de telefone de contato
 
-O número de telefone de contato permite obter os números de telefone de contato que o PayPal coleta de seus clientes. O PayPal sempre coleta números de telefone de contato dos titulares de contas do PayPal para ajudar a confirmar suas identidades e contatá-los para resolver problemas em suas contas ou para concluir seus processos de atendimento. No entanto, o PayPal desencoraja o uso de números de telefone de contato diretamente do comerciante, pois pode afetar negativamente as vendas. Consulte a documentação do [PayPal obter números de telefone de contato](https://www.sandbox.paypal.com/businessmanage/preferences/website) para obter mais informações.
+O número de telefone de contato permite obter os números de telefone de contato que o PayPal coleta de seus clientes. O PayPal sempre coleta números de telefone de contato dos titulares de contas do PayPal para ajudar a confirmar suas identidades e contatá-los para resolver problemas em suas contas ou para concluir seus processos de atendimento. No entanto, o PayPal desencoraja o uso de números de telefone de contato diretamente do comerciante, pois pode afetar negativamente as vendas. Consulte a documentação do [PayPal obter números de telefone de contato](https://www.sandbox.paypal.com/unifiedsettings/webPreferences) para obter mais informações.
 
 Este recurso é `off` por padrão. Ao ativá-lo, os administradores de loja podem ver números de telefone quando um cliente conclui um fluxo de Check-out de marca fora da página de check-out.
 
@@ -118,11 +124,11 @@ Para configurar o país do Comprador:
 
 1. Expanda a seção _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
 
-1. Na seção _[!UICONTROL Payment Services]_, expanda a seção&#x200B;_[!UICONTROL General Configuration]_.
+1. Na seção _[!UICONTROL Payment Services]_, expanda a seção_[!UICONTROL General Configuration]_.
 
 1. Defina **[!UICONTROL Method]** como `Sandbox`.
 
-1. Selecione o país desejado na lista suspensa **[!UICONTROL Buyer's country]**.
+1. Select o país desejado na lista suspensa **[!UICONTROL Buyer's country]**.
 
 1. Clique em **[!UICONTROL Save Config]** para salvar suas alterações.
 

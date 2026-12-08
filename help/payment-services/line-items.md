@@ -7,6 +7,12 @@ exl-id: f690ff94-f83d-4525-9d52-1dea25a71060
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -17,9 +23,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '690'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # Itens de linha para [!DNL Payment Services]
@@ -34,7 +40,7 @@ Essas informações são úteis para o atendimento ao cliente, gerenciamento de 
 
 ## Configurar itens de linha
 
-Os itens de linha são habilitados por padrão para [!DNL Payment Services]. Para configurar:
+[!DNL Payment Services] habilita itens de linha por padrão. Siga estas etapas para definir suas configurações:
 
 1. Na barra lateral _Admin_, navegue até **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 
@@ -42,7 +48,7 @@ Os itens de linha são habilitados por padrão para [!DNL Payment Services]. Par
 
 1. Expanda a seção _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
 
-1. Na seção _[!UICONTROL Payment Services]_, expanda a seção&#x200B;_[!UICONTROL Line Items]_.
+1. Na seção _[!UICONTROL Payment Services]_, expanda a seção_[!UICONTROL Line Items]_.
 
 1. Para **[!UICONTROL Line Items Enabled]**, selecione `Yes` para habilitar (padrão) ou `No` para desabilitar itens de linha.
 
@@ -60,7 +66,7 @@ Para exibir itens de linha:
 
 1. Clique em **Atividade** > **Todas as transações**.
 
-1. Selecione a ordem desejada e exiba seus itens de linha:
+1. Select a ordem desejada e exiba seus itens de linha:
 
    > Exemplo de itens de linha na visualização de painel do comprador
 
@@ -88,7 +94,7 @@ O objeto `unit_amount` contém os seguintes atributos:
 
 | Atributo | Tipo de dados | Descrição |
 | --- | --- | --- |
-| `currency_code` | String! | O [código de moeda ISO-4217 de três caracteres](https://developer.paypal.com/api/rest/reference/currency-codes/) que identifica a moeda. |
+| `currency_code` | String! | O [código de moeda ISO-4217 de três caracteres](https://developer.paypal.com/api/codes/currency) que identifica a moeda. |
 | `value` | String! | Indica o valor do item. O `currency_code` determina o número necessário de casas decimais, se houver. |
 
 ### `tax` atributos
@@ -97,7 +103,7 @@ O objeto `tax` contém os seguintes atributos:
 
 | Atributo | Tipo de dados | Descrição |
 | --- | --- | --- |
-| `currency_code` | String! | O [código de moeda ISO-4217 de três caracteres](https://developer.paypal.com/api/rest/reference/currency-codes/) que identifica a moeda. |
+| `currency_code` | String! | O [código de moeda ISO-4217 de três caracteres](https://developer.paypal.com/api/codes/currency) que identifica a moeda. |
 | `value` | String! | Indica o valor do item. Depende de cada `currency_code` para o número necessário de casas decimais. |
 
 ### `upc` atributos
@@ -156,11 +162,11 @@ O objeto `upc` contém os seguintes atributos:
 
 +++
 
-Consulte a [documentação do desenvolvedor do PayPal sobre os itens de linha](https://developer.paypal.com/docs/api/orders/v2/#definition-line_item){target=_blank} para obter mais informações sobre esses campos e suas limitações.
+Consulte a [documentação do desenvolvedor do PayPal sobre os itens de linha](https://developer.paypal.com/api/orders/v2/definitions/line_item){target=_blank} para obter mais informações sobre esses campos e suas limitações.
 
 ## Gerenciar itens de linha
 
-O Adobe Commerce [calcula o imposto com base no valor total de cada linha](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/stores-sales/site-store/taxes/taxes#warning-messages){target=_blank}, o que pode causar problemas de arredondamento se várias quantidades do mesmo item forem solicitadas ou se preços com imposto incluído forem exibidos no catálogo. Nesses casos, a quantidade total pode ser dividida em duas linhas, mas a quantidade será igual ao total de itens solicitados.
+O Adobe Commerce [calcula o imposto com base no valor total de cada linha](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/taxes/taxes#warning-messages){target=_blank}, o que pode causar problemas de arredondamento se várias quantidades do mesmo item forem solicitadas ou se preços com imposto incluído forem exibidos no catálogo. Nesses casos, a quantidade total pode ser dividida em duas linhas, mas a quantidade será igual ao total de itens solicitados.
 
 > Exemplo de itens de linha com problemas de arredondamento na exibição do painel do comerciante
 
@@ -168,9 +174,9 @@ O Adobe Commerce [calcula o imposto com base no valor total de cada linha](https
 
 +++Como o Adobe Commerce calcula um problema de arredondamento em itens de linha
 
-Os itens de linha para [!DNL Payment Services] equilibram esse problema de arredondamento de forma que o valor `unit_amount` ou `unit_tax` corresponda ao valor total do pedido. Um item pode ser dividido em duas linhas para resolver este problema de arredondamento:
+Os itens de linha para [!DNL Payment Services] resolvem esse problema de arredondamento de forma que o valor `unit_amount` ou `unit_tax` corresponda ao valor total do pedido. Um item pode ser dividido em duas linhas para resolver este problema de arredondamento:
 
-* Quando o problema de arredondamento aparecer no `unit_amount`, o comerciante deverá ver uma diferença no preço dessa linha adicional.
+* Quando o problema de arredondamento aparecer na `unit_amount`, o comerciante verá uma diferença de preço nessa linha adicional.
 * Quando o problema de arredondamento aparecer na `unit_tax`, nenhuma diferença será vista nos itens de linha individuais porque a `tax` não é exibida na grade, mas somente como um total na parte inferior.
 
 +++

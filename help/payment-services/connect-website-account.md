@@ -8,8 +8,12 @@ TQID: 'https://experienceleague.adobe.com/U1zGAU6vYKjk2tc2KXnvyqnYdbA2HKTCNZSKhH
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
     internal-label: Accounts
@@ -31,7 +35,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '393'
 ht-degree: 0%
@@ -48,7 +52,7 @@ Para instâncias do Commerce com **vários sites**, talvez você precise de **co
 
 A integração no nível do site só estará disponível depois que a loja atender aos seguintes requisitos:
 
-- A instalação do [Commerce Services Connector](https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/integration-services/saas) foi concluída.
+- A instalação do [Commerce Services Connector](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas) foi concluída.
 - Uma conta do PayPal é conectada ao escopo global (Configuração padrão).
 
 Você pode confirmar isso verificando se os seguintes campos estão preenchidos no escopo padrão:
@@ -61,7 +65,7 @@ Se esses campos estiverem vazios, você deverá [concluir a integração global]
 
 ## Iniciar a conexão no nível do site
 
-1. Na barra lateral _Admin_, vá para **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**&#x200B;e escolha **[!UICONTROL Payment Methods]**.
+1. Na barra lateral _Admin_, vá para **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**e escolha **[!UICONTROL Payment Methods]**.
 1. No seletor de escopo, no canto superior esquerdo, alterne de **[!UICONTROL Default Config]** para o **[!UICONTROL Website]** que deseja integrar.
 1. Clique em **[!UICONTROL Connect different account]**.
 
@@ -71,7 +75,7 @@ Se esses campos estiverem vazios, você deverá [concluir a integração global]
 
 Uma janela pop-up é aberta.
 
-1. Selecione seu **[!UICONTROL Country]** na lista suspensa.
+1. Select seu **[!UICONTROL Country]** na lista suspensa.
 1. Escolha seu tipo de integração: **[!UICONTROL Basic]** ou **[!UICONTROL Advanced]**.
 1. Clique em **[!UICONTROL Next]**.
 

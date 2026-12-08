@@ -7,9 +7,9 @@ role: Admin, Leader, User
 feature: Payments, Checkout
 recommendations: noDisplay
 nudge: true
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 57d4cdce5c3daceb540ff184036049512d9c3f58
 workflow-type: tm+mt
-source-wordcount: '121'
+source-wordcount: '127'
 ht-degree: 2%
 ---
 
@@ -21,9 +21,12 @@ ht-degree: 2%
 - [Notas de versão](release-notes.md)
 - Integrar [!DNL Payment Services] {#get-started}
   - [Visão geral da integração](onboard.md)
-  - [Instalar a extensão  [!DNL Payment Services] &#x200B;](install.md)
+  - [Instalar a extensão  [!DNL Payment Services] ](install.md)
   - [Conectar sua instância](connect.md)
   - [Configurar sandbox de teste](sandbox.md)
+  - Implementação do Hyvä {#hyva-implementation}
+    - [Temas Hyvä](hyva-themes.md)
+    - [Check-out da Hyvä](hyva-checkout.md)
   - [Ativar para produção](production.md)
 - Configurar [!DNL Payment Services] {#configure}
   - [Página inicial de [!DNL Payment Services]](payments-home.md)
@@ -51,4 +54,4 @@ ht-degree: 2%
 - Segurança e conformidade {#security-compliance}
   - [Segurança](security.md)
   - [Proteção contra fraude Signifyd](fraud-protection.md)
-- [Retornar à página inicial dos Serviços da Commerce](https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/home)
+- [Retornar à página inicial dos Serviços da Commerce](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home)

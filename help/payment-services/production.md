@@ -6,6 +6,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -26,7 +32,7 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '1110'
 ht-degree: 0%
@@ -48,10 +54,10 @@ Depois de [configurar seus Serviços Commerce](connect.md#configure-commerce-ser
 
    Esta opção estará visível se você ainda não tiver configurado o [!DNL Payment Services] como o método de pagamento para um ou mais sites.
 
-   Você é direcionado para a área de configurações na exibição Página Inicial com as opções relevantes expandidas (**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_), onde é possível habilitar as opções [!DNL Payment Services] como seu [método de pagamento](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"}.
+   Você é direcionado para a área de configurações na exibição Página Inicial com as opções relevantes expandidas (**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_), onde é possível habilitar as opções [!DNL Payment Services] como seu [método de pagamento](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"}.
 
-1. Em _[!UICONTROL General Configuration]_, defina **[!UICONTROL Enable]**&#x200B;como `Yes`.
-1. Defina **[!UICONTROL Payment Action]**, para _[!UICONTROL Credit Card Fields]_&#x200B;e_[!UICONTROL PayPal payment buttons]_, para um dos seguintes:
+1. Em _[!UICONTROL General Configuration]_, defina **[!UICONTROL Enable]**como `Yes`.
+1. Defina **[!UICONTROL Payment Action]**, para _[!UICONTROL Credit Card Fields]_e_[!UICONTROL PayPal payment buttons]_, para um dos seguintes:
 
    | Configuração | Descrição |
    |---|---|
@@ -66,7 +72,7 @@ Depois de [configurar seus Serviços Commerce](connect.md#configure-commerce-ser
 
 1. Clique em **[!UICONTROL Save]**.
 1. Clique em **[!UICONTROL Go to Payment Services]** para ser direcionado de volta à Página Inicial de [!DNL Payment Services].
-1. [Limpar o cache](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/tools/cache-management).
+1. [Limpar o cache](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management).
 
    A limpeza deve ser feita após cada alteração de configuração.
 
@@ -83,7 +89,7 @@ Os Serviços de Pagamento fornecem opções de pagamento [**Avançado** (com sup
 
    Esta opção estará visível se você ainda não tiver concluído a integração ao vivo do [!DNL Payment Services].
 
-1. No modal _Selecione seu país_, selecione o país do qual você está operando.
+1. No modal _Select em seu país_, selecione o país do qual você está operando.
 
    Atualmente, os Serviços de Pagamento oferecem suporte total para todas as opções de pagamento em [cinco países](compatibility.md#compatibility.md#standard-vs-advanced-payment-services-experience). Os Serviços de pagamento fornecem recursos de Finalização expressa (um subconjunto de opções de pagamento) para todos os outros países representados na lista de países.
 
@@ -128,7 +134,7 @@ Depois que o país for selecionado:
 
 1. Na barra lateral Admin, vá para **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**
 
-   O botão _[!UICONTROL Live onboarding]_&#x200B;não está mais visível e você vê uma caixa de texto &quot;[!UICONTROL Live payments pending]&quot;.
+   O botão _[!UICONTROL Live onboarding]_não está mais visível e você vê uma caixa de texto &quot;[!UICONTROL Live payments pending]&quot;.
 
    Nessa caixa de texto, também pode ser solicitado que você confirme seu endereço de email no PayPal para concluir a integração.
 
@@ -154,7 +160,7 @@ Para permitir que suas lojas sejam ativadas, solicite direitos de pagamentos à 
 1. Complete o formulário.
 1. Um membro da equipe de vendas entrará em contato com você.
 
-Como alternativa, você pode solicitar direitos de pagamento da Adobe em [business.adobe.com](https://business.adobe.com/br/resources/payment-services.html).
+Como alternativa, você pode solicitar direitos de pagamento da Adobe em [business.adobe.com](https://business.adobe.com/resources/payment-services.html).
 
 >[!IMPORTANT]
 >
@@ -166,7 +172,7 @@ Obtenha sua [!DNL Payment Services] _ID do Comerciante_:
 
 1. Na barra lateral _Admin_, vá para **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
 1. Na exibição Início, clique em **[!UICONTROL Settings]**. Consulte [Página inicial](payments-home.md) para obter mais informações.
-1. Selecione a _ID do Comerciante_ necessária e envie-a para seu Representante de vendas, que configurará a camada de preços correta.
+1. A Select exige a _ID do comerciante_ e a envia ao seu representante de vendas, que configurará o tipo de preço correto.
 
 Consulte [Processamento de Nível 2 e Nível 3](levels-card-payment-transactions.md) para obter mais informações sobre transações de pagamento.
 
@@ -178,9 +184,9 @@ Ativar pagamentos em tempo real:
 
 1. Na barra lateral _Admin_, vá para **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
 1. Na Página Inicial, clique em **[!UICONTROL Settings]** na parte superior direita da página. Consulte [Página inicial](payments-home.md) para obter mais informações.
-1. Na seção _[!UICONTROL General Configuration]_, defina **[!UICONTROL Payment mode]**&#x200B;como `Production`.
+1. Na seção _[!UICONTROL General Configuration]_, defina **[!UICONTROL Payment mode]**como `Production`.
 1. Clique em **[!UICONTROL Save]**.
-1. [Limpar o cache](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/tools/cache-management){target="_blank"}.
+1. [Limpar o cache](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management){target="_blank"}.
 
    >[!IMPORTANT]
    >

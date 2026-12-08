@@ -4,10 +4,16 @@ description: Instale a extensão Serviços de Pagamentos.
 exl-id: babaa91a-9376-4acb-b934-a89f9df52016
 role: Admin
 feature: Payments, Checkout, Install, Upgrade, Paas
-badgePaas: label="Somente PaaS" type="Informative" url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."
+badgePaas: label="Somente PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,9 +28,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 # Instalar [!DNL Payment Services]
@@ -33,13 +39,13 @@ Para começar a usar os Serviços de Pagamento para [!DNL Adobe Commerce] e [!DN
 
 >[!INFO]
 >
-> Consulte o vídeo [Configurar [!DNL Payment Services] para Adobe Commerce](https://experienceleague.adobe.com/pt-br/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-payment-services) para obter mais informações.
+> Consulte o vídeo [Configurar [!DNL Payment Services] para Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-payment-services) para obter mais informações.
 
 Baixar e instalar a extensão [!DNL Payment Services] para [!DNL Adobe Commerce] e [!DNL Magento Open Source] é uma etapa de pré-requisito para usar o [!DNL Payment Services].
 
 ## Baixar a extensão
 
-Você deve primeiro baixar a extensão do [Commerce Marketplace](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/start/resources/commerce-marketplace) antes de instalá-la.
+Você deve primeiro baixar a extensão do [Commerce Marketplace](https://experienceleague.adobe.com/en/docs/commerce-admin/start/resources/commerce-marketplace) antes de instalá-la.
 
 1. Navegue até a [extensão Serviços de Pagamento na Commerce Marketplace](https://commercemarketplace.adobe.com/magento-payment-services.html).
 1. Para escolher a edição e a versão, alterne **[!UICONTROL Edition]** e **[!UICONTROL Your store version]** para suas seleções preferidas.
@@ -58,9 +64,9 @@ Você pode instalar a extensão [!DNL Payment Services] para [!DNL Adobe Commerc
 
 O Composer usa essas chaves durante a instalação inicial do [!DNL Adobe Commerce] ou em situações nas quais as chaves do Composer não foram salvas anteriormente no arquivo `auth.json`.
 
-Consulte [Obter suas chaves de autenticação](https://experienceleague.adobe.com/pt-br/docs/commerce-operations/installation-guide/prerequisites/authentication-keys) para obter mais informações sobre como obter chaves do Composer.
+Consulte [Obter suas chaves de autenticação](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/prerequisites/authentication-keys) para obter mais informações sobre como obter chaves do Composer.
 
-Consulte [Instalar uma extensão](https://experienceleague.adobe.com/pt-br/docs/commerce-operations/installation-guide/tutorials/extensions) para obter mais informações sobre o que considerar antes de baixar e instalar uma extensão.
+Consulte [Instalar uma extensão](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/tutorials/extensions) para obter mais informações sobre o que considerar antes de baixar e instalar uma extensão.
 
 ### [!DNL Adobe Commerce] na infraestrutura em nuvem
 
@@ -119,6 +125,10 @@ Este método é usado para instalar a extensão [!DNL Payment Services] para uma
 >
 > [!DNL Payment Services] 1.6.1 é compatível com o PHP versões 7.x. No entanto, é altamente recomendável atualizar para a versão mais recente do [!DNL Payment Services].
 
+## Módulos de compatibilidade Hyvä
+
+Se sua loja usa o Hyvä, consulte [Instalar [!DNL Payment Services] para Temas Hyvä](hyva-themes.md) ou [Instalar [!DNL Payment Services] para Check-out Hyvä](hyva-checkout.md) para obter os requisitos do módulo de compatibilidade e as instruções de instalação.
+
 ## Atualizar a extensão
 
 Quando uma nova versão do [!DNL Payment Services] for lançada, você poderá atualizar facilmente sua extensão.
@@ -171,7 +181,7 @@ Para ver quais chaves do Composer estão configuradas:
    cat /path/to/auth.json
    ```
 
-1. Consulte [quais chaves estão associadas à sua conta do Commerce `MageID`](https://experienceleague.adobe.com/pt-br/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
+1. Consulte [quais chaves estão associadas à sua conta do Commerce `MageID`](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
 
 ### Memória insuficiente para o PHP
 
@@ -181,7 +191,7 @@ Se você vir o seguinte erro indicando que você não tem memória suficiente pa
 Fatal error: Allowed memory size of 2146435072 bytes exhausted (tried to allocate 4096 bytes) in phar:///usr/local/bin/composer/src/Composer/DependencyResolver/RuleWatchGraph.php on line 52
 ```
 
-[Aumente o limite de memória](https://experienceleague.adobe.com/pt-br/docs/commerce-on-cloud/user-guide/configure/app/php-settings#increase-php-memory-limit) para o PHP em seu ambiente no `php.ini`.
+[Aumente o limite de memória](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/app/php-settings#increase-php-memory-limit) para o PHP em seu ambiente no `php.ini`.
 
 Como alternativa, você pode especificar o limite de memória usando este comando: `php -d memory_limit=-1 [path to composer]/composer require magento/payment-services`.
 
