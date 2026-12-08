@@ -1,6 +1,6 @@
 ---
-title: Introdução ao [!DNL Live Search]
-description: Saiba mais sobre os requisitos de sistema e as etapas de instalação do [!DNL Live Search] na Adobe Commerce.
+title: Instalar ou Atualizar [!DNL Live Search]
+description: Saiba mais sobre os requisitos e as etapas do sistema para instalar ou atualizar o [!DNL Live Search] no Adobe Commerce.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 45b985f1-9afb-4a07-93e8-f2fe231c5400
@@ -41,16 +41,16 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 last-update: 2026-09-16
-source-git-commit: f6d90c3e1f57fbae87c87645c6914c19c4b731b7
+source-git-commit: 70a28237d3c5b35e70f47002b7c1f3066f9c125d
 workflow-type: tm+mt
-source-wordcount: '2978'
+source-wordcount: '2987'
 ht-degree: 0%
 ---
-# Configurar para sucesso com [!DNL Live Search]
+# Instalar ou atualizar [!DNL Live Search]
 
 O Adobe Commerce [!DNL Live Search] e o [[!DNL Catalog Service]](../catalog-service/guide-overview.md) trabalham juntos para fornecer uma solução de pesquisa intuitiva, relevante e eficiente. Essa solução permite que seus clientes encontrem exatamente o que precisam, rapidamente. Especificamente, [!DNL Catalog Service] exibe seus dados de catálogo para serviços SaaS, como [!DNL Live Search] para usar.
 
-Este artigo fornece as instruções passo a passo para implementar o [!DNL Live Search] com o [!DNL Catalog Service].
+Este artigo fornece as instruções passo a passo para implementar o [!DNL Live Search] com o [!DNL Catalog Service]. Para atualizar uma instalação existente, consulte [Atualizando o Live Search](#updating-live-search).
 
 ## Público-alvo
 
@@ -199,7 +199,7 @@ Siga estas instruções se estiver instalando o [!DNL Live Search] em uma instâ
    - Feed de categorias
    - Feed de permissões de categoria
 
-1. Habilite a extensão [!DNL Live Search] e desabilite o [!DNL OpenSearch] (Magento Elasticsearch e módulos OpenSearch).
+1. Habilite a extensão [!DNL Live Search] e desabilite [!DNL OpenSearch] (módulos Magento Elasticsearch e OpenSearch).
 
    ```bash
    bin/magento module:enable Magento_LiveSearchAdapter Magento_LiveSearchStorefrontPopover Magento_LiveSearchProductListing
@@ -299,14 +299,14 @@ Se você tiver uma versão do [!DNL Live Search] anterior à 4.0.0+, deverá hab
 
    ![Habilitar Widgets de Listagem de Produtos](assets/ls-admin-enable-widget.png)
 
-Quando você alterar essa configuração, a mensagem `Page cache is invalidated` será exibida. É necessário liberar o cache do Magento para salvar a alteração.
+Quando você alterar essa configuração, a mensagem `Page cache is invalidated` será exibida. É necessário liberar o Cache da Magento para salvar a alteração.
 
 1. Acesse a página [Gerenciamento de Cache](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/tools/cache-management) seguindo um destes procedimentos:
 
    - Clique no link **[!UICONTROL Cache Management]** na mensagem acima do espaço de trabalho.
    - Na barra lateral _Admin_, vá para **[!UICONTROL System]** > _[!UICONTROL Tools]_>**[!UICONTROL Cache Management]**.
 
-1. Selecione a **Configuração** [!UICONTROL Cache Type] e clique em **[!UICONTROL Flush Magento Cache]**.
+1. Select a **Configuração** [!UICONTROL Cache Type] e clique em **[!UICONTROL Flush Magento Cache]**.
 
    As alterações na loja são imediatas depois de liberar o cache.
 
@@ -348,7 +348,7 @@ Nesse cenário, você pode personalizar o JavaScript de acordo com suas necessid
 - [repositório de widgets PLP](https://github.com/adobe/storefront-product-listing-page)
 - [Pesquisar repositório de barras](https://github.com/adobe/storefront-search-as-you-type)
 
-## Atualizando [!DNL Live Search]
+## Atualizando [!DNL Live Search] {#updating-live-search}
 
 Antes de atualizar o [!DNL Live Search], verifique a versão do [!DNL Live Search] que está instalada usando o Composer.
 
@@ -462,7 +462,7 @@ Os widgets [!DNL Live Search] oferecem suporte aos seguintes idiomas:
 
 |  |  |  |  |
 |---|---|---|---|
-| Idioma | Região | Código do idioma | Localidade do Magento |
+| Idioma | Região | Código do idioma | Localidade da Magento |
 | Búlgaro | Bulgária | bg_BG | bg_BG |
 | Catalão | Espanha | ca_ES | ca_ES |
 | Tcheco | República Checa | cs_CZ | cs_CZ |

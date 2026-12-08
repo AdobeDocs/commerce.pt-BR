@@ -1,6 +1,6 @@
 ---
 title: Configuração do Live Search
-description: O espaço de trabalho  [!DNL Live Search]  é usado para configurar, gerenciar e monitorar o desempenho da pesquisa.
+description: O espaço de trabalho [!DNL Live Search] é usado para configurar, gerenciar e monitorar o desempenho da pesquisa.
 exl-id: 07c32b26-3fa4-4fae-afba-8a10866857c3
 TQID: https://experienceleague.adobe.com/RQ6BKo7AknERkwrXylYHNAuD-FDxLvG74nU1YvuVgwE
 product_v2:
@@ -19,13 +19,11 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 127067a1ef47c7d9e51c5792e03b568dd818fe8e
+source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
 workflow-type: tm+mt
-source-wordcount: 2360
+source-wordcount: '2389'
 ht-degree: 0%
-
 ---
-
 # Configuração do Live Search
 
 O espaço de trabalho é onde você configura, gerencia e monitora o desempenho do [!DNL Live Search]. O menu na parte superior fornece acesso às ferramentas em cada área funcional. Os recursos disponíveis refletem a seleção de menu atual.
@@ -38,6 +36,8 @@ Para garantir que cada área funcional do espaço de trabalho contenha os dados 
 
 1. Luma - A coleção de dados está disponível por padrão.
 1. Headless - a coleta de dados deve ser configurada manualmente, dependendo da implementação da loja.
+
+Para obter uma introdução aos recursos vinculados do desenvolvedor, consulte o [Guia de Eventos da Adobe Commerce Storefront](./developer-documentation.md) na documentação da Adobe Developer. Este guia explica os eventos da loja, a coleção de eventos e a configuração.
 
 Para obter mais informações sobre os eventos necessários que você precisa adicionar para uma loja headless, consulte a seguinte documentação:
 
@@ -72,8 +72,8 @@ Para produzir resultados altamente direcionados, revise o conjunto de atributos 
 Para permitir que os atributos sejam pesquisáveis, conclua as seguintes etapas:
 
 1. No Administrador, vá para **Lojas** > *Atributo* > **Produto**.
-1. Selecione o atributo que você deseja pesquisar, como `color`.
-1. Selecione **Propriedades da vitrine** e defina **Usar na Pesquisa** como `yes`.
+1. Select o atributo que você deseja pesquisar, como `color`.
+1. **Propriedades da vitrine** do Select e definir **Usar na Pesquisa** como `yes`.
 
 [!DNL Live Search] também respeita o [peso](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/catalog/catalog/search/search-results#weighted-search) de um atributo de produto, conforme definido no Adobe Commerce. Os atributos com um peso maior aparecem mais alto nos resultados da pesquisa.
 
