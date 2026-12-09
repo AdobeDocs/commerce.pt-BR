@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
+source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
 workflow-type: tm+mt
-source-wordcount: '11751'
+source-wordcount: '11715'
 ht-degree: 0%
 ---
 # Notas de versão
@@ -84,24 +84,24 @@ Saiba mais em [Administrador do Commerce na Experiência unificada da Adobe](htt
 
 ## Dezembro de 2026 - versão #2 {#latest}
 
-[!BADGE Sandbox]{type=Caution tooltip="Os itens listados estão disponíveis atualmente apenas em ambientes de sandbox. A Adobe disponibiliza novas versões em ambientes de sandbox primeiro para fornecer tempo para testar alterações futuras antes que a versão esteja disponível em ambientes de produção."}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE Produção]{type=Neutral tooltip="Os itens listados estão disponíveis atualmente em Ambientes de produção."}
 
-Os itens a seguir serão lançados para ambientes de Produção em 8 de dezembro de 2026.
+Os itens a seguir foram lançados para ambientes de Produção em 8 de dezembro de 2026.
 
 >[!BEGINSHADEBOX]
 
 ### Anexar arquivos do PDF a emails personalizados
 
-O ponto de extremidade REST [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) agora aceita uma matriz `attachments` opcional, que permite enviar arquivos, como um rótulo de retorno, com um email. <!-- ACCS-2224 -->
+O ponto de extremidade REST [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email#attach-files-to-an-email) agora aceita uma matriz `attachments` opcional, que permite enviar arquivos, como um rótulo de retorno, com um email. <!-- ACCS-2224 -->
 
 1. Carregar o arquivo com os [pontos de extremidade de carregamento pré-assinados](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads), definindo `mediaResourceType` como `CUSTOM_EMAIL_ATTACHMENT`.
 1. Envie a `key` retornada pelo carregamento na matriz `attachments`, com uma `filename` opcional para mostrar ao destinatário.
 
 ### Cancelar itens de pedido selecionados
 
-O novo ponto de extremidade REST `POST /V1/orders/:orderId/cancel-items` cancela os itens de pedido selecionados sem afetar o restante do pedido.<!-- ACCS-2379, ACCS-2380 -->
+O novo ponto de extremidade REST [`POST /V1/orders/:orderId/cancel-items`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management#cancel-selected-order-items) cancela os itens de pedido selecionados sem afetar o restante do pedido. <!-- ACCS-2379, ACCS-2380 -->
 
 O cancelamento de itens selecionados não anula pagamentos nem aciona webhooks de cancelamento de ordem inteira.
 
@@ -113,12 +113,6 @@ Os webhooks de coleta de totais e de cobrança de impostos indisponíveis agora 
 * As linhas de produto em `oopQuote.items` da carga do webhook de cobrança de imposto incluem `line_key` do item de carrinho correspondente. <!-- CEXT-7102, ACCS-2275 -->
 * Em preço de item e respostas de desconto, consulte um item não salvo por seu `line_key`. Use `line_key` em vez de `item_id` em uma entrada `price_updates` ou chaves de linha de lista em `discount_item_id_array`.
 * Os itens do carrinho nas cargas de webhook coletor de totais fora de processo agora incluem `is_virtual`, que inclui itens que não foram salvos. <!-- ACCS-2383 -->
-
-### Listar cadeias de edição de pedidos de um cliente
-
-O novo objeto `Customer.order_chains` do GraphQL lista as cadeias de edição de pedidos de um cliente, um pedido original e cada pedido editado a partir dele, para a exibição de loja atual. As cadeias com a atividade mais recente são listadas primeiro. <!-- ACCS-2226, ACCS-2248 -->
-
-Para ativar esse recurso, entre em contato com o Gerente de sucesso do cliente da Adobe Commerce ou crie um tíquete de suporte.
 
 ### Marcar taxas de remessa como indisponíveis
 
@@ -132,7 +126,7 @@ O novo webhook `plugin.magento.out_of_process_payment_methods.api.refund_request
 
 ### Recuperar produtos comparados para criação de ordem de Administrador
 
-Os novos pontos de extremidade REST do Administrador retornam os produtos comparados de um cliente, para que uma página Criar pedido personalizada criada com o [!DNL Admin UI SDK] possa adicioná-los ao carrinho.
+Os novos [pontos de extremidade REST do administrador](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-compare-lists) retornam os produtos comparados de um cliente, para que uma página Criar Pedido personalizada criada com o [!DNL Admin UI SDK] possa adicioná-los ao carrinho.
 
 * `GET /V1/customers/:customerId/compare-list/items` retorna os produtos na lista de comparação do cliente. <!-- ACCS-2331 -->
 
@@ -147,7 +141,7 @@ Este recurso exige que você [habilite os relatórios](https://experienceleague.
 
 ### Definir datas de expiração para cupons individuais
 
-As regras de preço do carrinho que usam um cupom específico agora podem definir uma data de expiração para cada código de cupom. <!-- CCSAAS-5883 -->
+As regras de preço do carrinho que usam um cupom específico agora podem definir uma [data de expiração para cada código de cupom](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates). <!-- CCSAAS-5883 -->
 
 Para usar datas de expiração de cupom, ative **[!UICONTROL Use individual coupon expiration dates]** na regra de preço do carrinho. Esta opção está disponível para [!UICONTROL Specific Coupon] regras que não geram automaticamente códigos de cupom.
 
