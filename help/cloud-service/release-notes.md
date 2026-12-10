@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
+source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
 workflow-type: tm+mt
-source-wordcount: '11715'
+source-wordcount: '11742'
 ht-degree: 0%
 ---
 # Notas de versão
@@ -107,7 +107,7 @@ O cancelamento de itens selecionados não anula pagamentos nem aciona webhooks d
 
 ### Identificar itens de carrinho não salvos em webhooks
 
-Os webhooks de coleta de totais e de cobrança de impostos indisponíveis agora usam as chaves de linha do carrinho adicionadas em [Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes) para que os aplicativos possam trabalhar com itens do carrinho antes de serem salvos:
+Os webhooks fora do processo [cobrador de totais](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/totals-collector-development-considerations#identify-cart-items) e [cobrança de impostos](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/tax-use-cases#identify-cart-items) agora usam as chaves de linha do carrinho adicionadas em [Webhooks do Adobe Commerce 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes), para que os aplicativos possam trabalhar com itens do carrinho antes de serem salvos:
 
 * As cargas de webhook do coletor de totais (descontos, taxas personalizadas e preços de item) incluem os `line_key` e `parent_line_key` de cada item do carrinho.
 * As linhas de produto em `oopQuote.items` da carga do webhook de cobrança de imposto incluem `line_key` do item de carrinho correspondente. <!-- CEXT-7102, ACCS-2275 -->

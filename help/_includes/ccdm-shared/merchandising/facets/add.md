@@ -1,7 +1,7 @@
 ---
-source-git-commit: 06042742e80262e45d6f0ccd11036d48a861f267
+source-git-commit: 2dfbe2a0e2f608fd7ba24e88673c97cc581c2292
 workflow-type: tm+mt
-source-wordcount: '443'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
@@ -72,7 +72,7 @@ O pin altera a cor quando clicado e é usado para mover a faceta para a seção 
 1. Clique em **Excluir**.
 1. Quando for solicitada a confirmação, clique em **Excluir faceta**.
 
-   A faceta excluída desaparece das solicitações de vitrine fora do cache imediatamente. As solicitações em cache podem continuar a exibi-lo por até 15 minutos.
+   A faceta excluída desaparece da loja imediatamente.
 
 ## Informações adicionais
 
