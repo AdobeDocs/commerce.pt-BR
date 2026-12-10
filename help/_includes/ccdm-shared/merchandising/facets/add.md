@@ -1,7 +1,7 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 06042742e80262e45d6f0ccd11036d48a861f267
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 <!--
@@ -28,7 +28,7 @@ Qualquer atributo de produto filtrável pode ser usado como uma faceta. Os aspec
    - Na lista *Atributos de facetas*, escolha o atributo de produto que deseja usar como faceta e clique em **Adicionar**.
    - Para localizar um atributo de produto específico, insira os primeiros caracteres do nome do atributo na caixa *Pesquisar*. Em seguida, clique em **Adicionar**.
 
-   A faceta é adicionada à parte inferior da lista *Facetas dinâmicas* e o botão *Publicar alterações* fica disponível.
+   A faceta é adicionada à parte inferior da lista *Facetas dinâmicas*.
 
 1. Se a faceta que você deseja adicionar não puder ser encontrada, use a [API de Metadados](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"} para definir o parâmetro `filterable`:
 
@@ -71,12 +71,8 @@ O pin altera a cor quando clicado e é usado para mover a faceta para a seção 
 1. Localize a faceta na lista e clique no seletor (![Mais seletor](/help/assets/ccdm-shared/recommendations/btn-more.png)) mais.
 1. Clique em **Excluir**.
 1. Quando for solicitada a confirmação, clique em **Excluir faceta**.
-A faceta é removida da loja após as alterações serem publicadas.
 
-## Publicar alterações
-
-1. Para atualizar a loja com suas alterações, clique em **[!UICONTROL Publish]**.
-1. Aguarde cerca de 15 minutos para que as atualizações apareçam em sua loja.
+   A faceta excluída desaparece das solicitações de vitrine fora do cache imediatamente. As solicitações em cache podem continuar a exibi-lo por até 15 minutos.
 
 ## Informações adicionais
 

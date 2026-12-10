@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
+source-git-commit: a962370edc2bb3d4632f87098c4dcbd39254e111
 workflow-type: tm+mt
-source-wordcount: '2389'
+source-wordcount: '2400'
 ht-degree: 0%
 ---
 # Configuração do Live Search
@@ -196,7 +196,7 @@ A seção a seguir descreve as definições de configuração do Commerce com e 
 | Lojas > Configuração > Catálogo > Catálogo > Pesquisa no catálogo > Duração mínima da consulta | O número mínimo de caracteres permitidos em uma pesquisa de catálogo. | Sim | Sim |
 | Lojas > Configuração > Catálogo > Catálogo > Pesquisa no catálogo > Produtos por página em valores permitidos da grade | Determina o número de produtos exibidos na exibição de grade. | Sim | Sim |
 | Lojas > Configuração > Catálogo > Catálogo > Pesquisa no catálogo > Produtos por página no valor padrão da grade | Determina o número de produtos exibidos por página por padrão na exibição de grade. | Sim. Máximo de 100 produtos | Sim. Máximo de 100 produtos |
-| Lojas > Configuração > Catálogo > Inventário > Exibir Produtos Sem Estoque | Exibe os produtos que estão esgotados. | Sim | Sim |
+| Lojas > Configuração > Catálogo > Inventário > Exibir Produtos Sem Estoque | Exibe os produtos que estão esgotados. Não disponível no Administrador [!DNL Adobe Commerce as a Cloud Service]. Consulte [Gerenciar produtos indisponíveis](manage-out-of-stock-products.md#api-filter). | Sim | Sim |
 | Lojas > Configuração > Moeda > Moeda de Exibição Padrão | A moeda principal usada para exibir preços. | Sim | Sim |
 | Lojas > Configuração > Geral > Configuração de Moeda > Opções de Moeda > Moeda Base | A moeda principal usada para todas as transações de pagamento online. | Sim | Sim |
 

@@ -17,13 +17,11 @@ role_v2:
 topic_v2:
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 0a8adc9dc2c13e0f74fa21b0fbdeb3b904a9bcc6
+source-git-commit: f04d6b923f27116409c9b3b51a3431c8053653df
 workflow-type: tm+mt
-source-wordcount: 2878
+source-wordcount: '2833'
 ht-degree: 0%
-
 ---
-
 # Adicionar regras
 
 Para criar uma regra, a primeira etapa é usar o editor de regras para definir as condições no texto de query do comprador que acionam os eventos associados. Em seguida, complete os detalhes da regra, teste os resultados e publique a regra.
@@ -75,7 +73,7 @@ Inicialmente, o painel de teste renderiza a consulta na caixa de pesquisa Condi�
 1. Para criar uma regra com várias condições, clique em **Adicionar condição**.
 Uma regra pode ter até dez condições. O operador lógico que junta duas condições se baseia na configuração *Correspondência* atual. Por padrão, *Correspondência* é `All` e o operador lógico é `AND`.
 
-1. Selecione a segunda condição e insira o texto de consulta necessário.
+1. Select a segunda condição e insira o texto de consulta necessário.
 
 1. Para alterar a lógica da regra, altere a configuração **Corresponder** para determinar com que proximidade os critérios de pesquisa do comprador devem corresponder à condição de consulta. Defina **Correspondência** para um dos seguintes:
 
@@ -104,7 +102,7 @@ Os proprietários de lojas podem configurar os seguintes tipos de estratégias d
 * Tendência: retroage aos eventos de exibição de página nas últimas 72 horas para eventos em segundo plano e 24 horas para eventos em primeiro plano.
 * Nenhum: os produtos são ordenados por Relevância.
 
-Selecione o tipo de estratégia para a regra. A janela **[!UICONTROL Test your rule]** exibe os resultados esperados.
+Select o tipo de estratégia para a regra. A janela **[!UICONTROL Test your rule]** exibe os resultados esperados.
 
 ### Sinais comportamentais para produtos e variantes configuráveis {#behavioral-signals-variants}
 
@@ -143,10 +141,6 @@ Use este controle para equilibrar a influência de **sinais comportamentais** na
 
 Use o **pin**, **boost** ou **bury** quando precisar de produtos específicos em posições exatas ou visibilidade garantida, independentemente dos sinais de todo o catálogo. **[!UICONTROL Intelligent Ranking Boost]** ajusta o peso comportamental **global** dessa regra; ele não substitui o controle no nível de SKU.
 
->[!NOTE]
->
-> Um **[!UICONTROL Intelligent Ranking Boost]** alto pode compensar um **aumento manual** no mesmo produto. Se uma SKU aumentada estiver em uma posição inferior à que você espera em **[!UICONTROL Test your rule]** ou na vitrine, **[!UICONTROL Intelligent Ranking Boost]** ou **marque** o produto para uma posição específica. Qualquer alteração faz com que o produto classificado manualmente fique mais alto nos resultados.
-
 ### Como funciona a pontuação inteligente de classificação (pesquisa)
 
 Para **regras de pesquisa** (e a consulta de teste no editor de regras), a classificação inteligente determina a ordem final do produto ao combinar dois fatores principais: **relevância textual** e **sinais comportamentais**. Entender como esses fatores interagem ajuda a definir expectativas realistas para os resultados da pesquisa.
@@ -184,7 +178,7 @@ Consulte [regras de pesquisa](./best-practice.md#search-rules) para saber como m
 * Se os resultados de classificação inteligentes não estiverem correlacionados com as vendas reais ou com o desempenho da exibição, confirme se todas as variantes de produto relevantes estão atribuídas à categoria que está sendo analisada. As atribuições de categoria de variante ausentes são uma causa comum e facilmente ignorada do comportamento inesperado da classificação. Consulte [Sinais comportamentais para produtos e variantes configuráveis](#behavioral-signals-variants).
 * Para garantir que a classificação inteligente funcione corretamente, verifique se o **Peso da Pesquisa** para qualquer atributo de produto usado para pesquisa ou filtragem (facetas) é `5` ou menos. Para localizar esta configuração no [!DNL Commerce] Admin:
 
-  1. Selecione **Lojas** > _Atributos_ > **Produto**.
+  1. Select **Lojas** > _Atributos_ > **Produto**.
   1. Procure o atributo, como &quot;nome&quot;.
   1. Na página **Informações do Atributo** > **Propriedades da vitrine**, defina o peso da pesquisa como menor ou igual a `5`.
 

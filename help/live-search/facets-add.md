@@ -15,9 +15,9 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: a652b6d5659dd6d5aede27d771736222b72b9c5e
+source-git-commit: fe34f3ea31f9901fb0710012bf2034f624ad1b28
 workflow-type: tm+mt
-source-wordcount: '622'
+source-wordcount: '620'
 ht-degree: 3%
 ---
 # Adicionar facetas
@@ -40,7 +40,8 @@ Qualquer atributo de produto filtrável pode ser usado como uma faceta, exceto o
    * Para localizar um atributo de produto específico, insira os primeiros caracteres do nome do atributo na caixa *Pesquisar*. Em seguida, clique em **Adicionar**.
 
      Para configurar os intervalos e agrupamentos de facetas de preços, consulte [Configurações](settings.md). Para saber mais, vá para [Tipos de facetas](facets-type.md).
-     A faceta é adicionada à lista *Facetas Dinâmicas* em ordem crescente e o botão *Publicar alterações* fica disponível.
+
+A faceta é adicionada à lista *Facetas Dinâmicas*, que é classificada em ordem alfabética e diferencia maiúsculas de minúsculas.
 
 1. Se a faceta que você deseja adicionar não puder ser encontrada, vá para **Lojas** > Atributos > **Produto** e verifique se o atributo tem as [propriedades necessárias](facets.md) para ser usado como uma faceta. Se necessário, atualize as seguintes propriedades da loja do atributo:
 

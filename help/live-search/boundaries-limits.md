@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 82da0a6749a2c3e6496992a6450c9ea0e7070b17
+source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
 workflow-type: tm+mt
-source-wordcount: '1448'
+source-wordcount: '1471'
 ht-degree: 0%
 ---
 # Limites e limites
@@ -69,7 +69,7 @@ Quando se trata de pesquisa no site, o Adobe Commerce oferece opções. Para gar
 - Por padrão, você pode configurar até 100 atributos filtráveis como facetas. Os comerciantes qualificados podem solicitar um aumento máximo de 500 facetas por meio do [Suporte da Adobe](https://experienceleague.adobe.com/pt-br/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"}; a aprovação está sujeita à qualificação e avaliação de desempenho.
 - Dentro de uma faceta, um máximo de 100 grupos podem ser retornados. Se você precisar retornar mais de 100 compartimentos, [crie um tíquete de suporte](https://experienceleague.adobe.com/pt-br/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) para que a Adobe possa analisar o impacto no desempenho e determinar se é viável aumentar esse limite no seu ambiente.
 - Os aspectos dinâmicos podem causar problemas de desempenho em índices grandes e índices com alta ordinalidade. Se você tiver criado facetas dinâmicas e notar qualquer deterioração de desempenho ou carregamento de página sem erros de tempo limite, tente alterar suas facetas para fixado para determinar se isso resolve seu problema de desempenho.
-- O status do estoque (`quantity_and_stock_status`) não tem suporte como uma faceta. No Administrador, você pode definir [!UICONTROL Display Out of Stock Products] = [!UICONTROL No] para filtrar produtos de falta de estoque. Esta funcionalidade tem suporte nativo no módulo `[PLP Widget](plp-styling.md)`. Para obter detalhes, consulte [Gerenciar produtos indisponíveis](manage-out-of-stock-products.md).
+- O status do estoque (`quantity_and_stock_status`) não tem suporte como uma faceta. Em [!DNL Adobe Commerce] na infraestrutura de nuvem e no local, você pode definir [!UICONTROL Display Out of Stock Products] = [!UICONTROL No] no Administrador para filtrar produtos indisponíveis. Esta funcionalidade tem suporte nativo no módulo [PLP Widget](plp-styling.md). A configuração não está disponível no Administrador [!DNL Adobe Commerce as a Cloud Service]; portanto, use um filtro de API `inStock`. Para obter detalhes, consulte [Gerenciar produtos indisponíveis](manage-out-of-stock-products.md).
 - Atributos de tipo de data não são suportados como uma faceta.
 - Quaisquer alterações feitas nos metadados do atributo após esse atributo ser adicionado como uma faceta não serão refletidas na faceta.
 - Você pode ter até 50 atributos classificáveis e 200 atributos pesquisáveis.

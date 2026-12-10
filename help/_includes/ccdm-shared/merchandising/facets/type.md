@@ -1,7 +1,7 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 09c4e7afffa9cc12bcd7b61bd0678815093d43e6
 workflow-type: tm+mt
-source-wordcount: '209'
+source-wordcount: '235'
 ht-degree: 0%
 ---
 <!--
@@ -20,7 +20,7 @@ Os aspectos vêm em diversos tipos e aparecem na lista *Filtros* somente quando 
 
 - Facetas fixadas — As facetas mais usadas podem ser fixadas no topo da lista. As facetas restantes estão listadas na ordem *Tipo de classificação* depois das facetas fixadas.
 - Aspectos dinâmicos — Atributos de produto que o [Adobe AI](https://business.adobe.com/br/ai.html) considera mais relevantes para um conjunto de produtos e uma consulta. O cálculo leva em conta os metadados do atributo de todo o catálogo e determina, no momento da consulta, os aspectos mais relevantes da consulta.
-- Facetas de preço — Devolve produtos por faixa de preço. Você pode especificar o número de seleções e o intervalo de preços no espaço de trabalho [*Configurações*](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/settings).
+- Facetas de preço — Devolve produtos por faixa de preço. No espaço de trabalho [*Configurações*](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/settings), especifique o número de seleções e o valor do intervalo para cada intervalo de preços. Os valores padrão são 8 seleções com um valor de intervalo de 5. Leva aproximadamente 15 minutos para as configurações atualizadas aparecerem na loja.
 
 ## Rótulos de facetas
 

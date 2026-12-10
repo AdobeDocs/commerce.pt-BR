@@ -23,9 +23,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '495'
 ht-degree: 0%
 ---
 # Gerenciar produtos indisponíveis
@@ -40,17 +40,23 @@ O atributo de estoque do Adobe Commerce `quantity_and_stock_status` não tem sup
 
 Use uma das seguintes abordagens para ocultar produtos indisponíveis.
 
-### Configuração do Commerce
+### Configuração do Commerce {#commerce-configuration}
 
-1.No *Administrador*, vá para **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**.
+Use a configuração de inventário para ocultar produtos indisponíveis de consultas de vitrine que passam pelo widget PLP.
 
-1.Defina **[!UICONTROL Display Out of Stock Products]** como **[!UICONTROL No]**.
+>[!IMPORTANT]
+>
+>A configuração **[!UICONTROL Display Out of Stock Products]** está disponível somente em [!DNL Adobe Commerce] na infraestrutura de nuvem e no local. Não está disponível no [!DNL Adobe Commerce as a Cloud Service] Administrador. Para [!DNL Adobe Commerce as a Cloud Service], use o [filtro de API](#api-filter).
+
+1. No *Admin*, vá para **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**.
+
+1. Defina **[!UICONTROL Display Out of Stock Products]** como **[!UICONTROL No]**.
 
 1. Clique em **[!UICONTROL Save Config]**.
 
-Quando **[!UICONTROL Display Out of Stock Products]** está definido como `No`, [!DNL Live Search] adiciona `inStock = 'no` às consultas de vitrine através do widget PLP, assim os produtos indisponíveis não são retornados.
+Quando **[!UICONTROL Display Out of Stock Products]** está definido como `No`, [!DNL Live Search] adiciona um filtro `inStock` = `true` para consultas de vitrine através do widget PLP, assim os produtos esgotados não são retornados.
 
-### Filtro de API
+### Filtro de API {#api-filter}
 
 Ao chamar a API [!DNL Live Search] diretamente (GraphQL ou REST), filtre explicitamente os produtos indisponíveis, por exemplo:
 
