@@ -55,7 +55,7 @@ Seu catálogo pode conter exatamente o que este comprador precisa. Mas se o assi
 
 A oportunidade de influenciar uma decisão de compra pode ser perdida antes mesmo que o comprador visite sua loja.
 
-A pesquisa [de outubro de 2026 da Adobe](https://business.adobe.com/br/blog/ai-traffic-higher-revenue-per-visit-retail-holiday) mostra que o tráfego referenciado por IA para sites de varejo dos EUA cresceu 71% ano após ano em setembro de 2026. Essas visitas geraram 83% mais receita por visita do que o tráfego de fontes que não são de IA.
+A pesquisa [de outubro de 2026 da Adobe](https://business.adobe.com/blog/ai-traffic-higher-revenue-per-visit-retail-holiday) mostra que o tráfego referenciado por IA para sites de varejo dos EUA cresceu 71% ano após ano em setembro de 2026. Essas visitas geraram 83% mais receita por visita do que o tráfego de fontes que não são de IA.
 
 Para as empresas comerciais, isso representa mais do que uma fonte emergente de tráfego. Ele introduz um novo ambiente competitivo em que a capacidade dos sistemas de IA de descobrir, entender e recomendar produtos se torna cada vez mais importante para a aquisição de clientes.
 
@@ -183,7 +183,7 @@ O Adobe Commerce atende a esses requisitos complementares por meio de dois recur
 
 ### Enriquecimento de PDP: torne as características do seu produto visíveis
 
-O [Enriquecimento da página de detalhes do produto](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment) ajuda os rastreadores de IA a acessar uma representação mais completa das informações disponíveis no catálogo de comércio.
+O [Enriquecimento da página de detalhes do produto](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment) ajuda os rastreadores de IA a acessar uma representação mais completa das informações disponíveis no catálogo de comércio.
 
 O Adobe Commerce gera uma carga de dados estruturados do produto contendo informações como atributos, especificações, variantes, opções e relacionamentos de categoria do produto.
 
@@ -205,7 +205,7 @@ Para comerciantes, isso ajuda a:
 
 ### Enriquecimento do catálogo: conectar as características do produto à intenção do comprador
 
-O [Enriquecimento do catálogo](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment) ajuda os comerciantes a melhorar o modo como os produtos são compreendidos, transformando as informações existentes do produto em nomes e descrições focados no comprador.
+O [Enriquecimento do catálogo](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment) ajuda os comerciantes a melhorar o modo como os produtos são compreendidos, transformando as informações existentes do produto em nomes e descrições focados no comprador.
 
 O recurso usa informações de catálogo para gerar conteúdo que comunica benefícios, recursos e aplicativos reais do produto.
 
@@ -229,7 +229,7 @@ As necessidades do comprador não são estáticas. Eventos sazonais, preferênci
 
 Um comerciante de móveis que se prepara para a temporada de volta à escola pode priorizar mesas compactas e assentos adequados para alojamento estudantil. Um comerciante de calçado que se prepara para o inverno pode concentrar-se em produtos com características verificadas de resistência às intempéries.
 
-A [Governança de marca](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance) permite que os comerciantes definam requisitos para o conteúdo de catálogo gerado, incluindo tom, terminologia, capitalização e regras específicas de campanha. O Adobe Commerce permite que os comerciantes priorizem o enriquecimento por meio de sinais de tráfego agênticos ou selecionem manualmente os produtos para iniciativas comerciais específicas.
+A [Governança de marca](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance) permite que os comerciantes definam requisitos para o conteúdo de catálogo gerado, incluindo tom, terminologia, capitalização e regras específicas de campanha. O Adobe Commerce permite que os comerciantes priorizem o enriquecimento por meio de sinais de tráfego agênticos ou selecionem manualmente os produtos para iniciativas comerciais específicas.
 
 Isso torna o enriquecimento do produto uma atividade contínua controlada pelo comerciante em vez de um exercício único de otimização de conteúdo.
 
@@ -239,10 +239,10 @@ O ![diagrama infográfico apresenta o Ciclo de Vida da Descoberta de Produtos co
 
 ## Comece a preparar sua loja para a descoberta de produtos orientados por IA
 
-Explore os [recursos no Adobe Commerce](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/guide-overview) para começar:
+Explore os [recursos no Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview) para começar:
 
-- [Enriquecimento da Página de Detalhes do Produto](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment): Torne as características de produto estruturadas acessíveis aos rastreadores de IA.
-- [Enriquecimento do catálogo](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment): melhore os nomes e descrições dos produtos para alinhá-los melhor à intenção do comprador.
+- [Enriquecimento da Página de Detalhes do Produto](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment): Torne as características de produto estruturadas acessíveis aos rastreadores de IA.
+- [Enriquecimento do catálogo](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment): melhore os nomes e descrições dos produtos para alinhá-los melhor à intenção do comprador.
 
 As empresas da Commerce podem começar avaliando seus catálogos em relação a três questões fundamentais:
 

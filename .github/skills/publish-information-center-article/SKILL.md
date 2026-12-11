@@ -4,7 +4,7 @@ description: Prepare e publique Insights do Adobe Commerce Information Center e 
 argument-hint: "Jira article ticket URL or key, and optional epic key"
 source-git-commit: a1d0cb477b877620a08e5b247837f7114bd1b685
 workflow-type: tm+mt
-source-wordcount: '1793'
+source-wordcount: '1773'
 ht-degree: 0%
 ---
 
