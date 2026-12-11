@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 82da0a6749a2c3e6496992a6450c9ea0e7070b17
+source-git-commit: 41eabd906260d2e48fd86f830ae6ca87c6359e22
 workflow-type: tm+mt
-source-wordcount: '3008'
+source-wordcount: '3023'
 ht-degree: 0%
 ---
 # Práticas recomendadas
@@ -195,7 +195,7 @@ Verifique se cada produto tem conteúdo relevante em cada atributo pesquisável.
 
 #### Solução de problemas
 
-Se os resultados da pesquisa forem aleatórios ou irrelevantes, use esta lista de verificação antes de escalonar como um defeito do produto:
+Se os resultados da pesquisa forem aleatórios ou irrelevantes, use esta lista de verificação antes de classificá-la como um defeito do produto. Para cenários de classificação específicos, como uma classificação de produto principal abaixo de seus acessórios, consulte [Solução de problemas [!DNL Live Search]](playbook.md#relevance).
 
 1. **Revisar configuração de atributo pesquisável:**
 

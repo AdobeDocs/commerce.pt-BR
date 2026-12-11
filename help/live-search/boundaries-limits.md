@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
+source-git-commit: 24e62676bf78c0e825c70e1b03fcf0d9f640c8b5
 workflow-type: tm+mt
-source-wordcount: '1471'
+source-wordcount: '1284'
 ht-degree: 0%
 ---
 # Limites e limites
@@ -125,10 +125,4 @@ Quando se trata de pesquisa no site, o Adobe Commerce oferece opções. Para gar
 
 ## Solução de problemas
 
-Para obter ajuda com a solução de problemas comuns em [!DNL Live Search], consulte os seguintes artigos da base de dados de conhecimento:
-
-- [[!DNL Live Search] catálogo não sincronizado](https://experienceleague.adobe.com/pt-br/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-catalog-data-sync) - Fornece soluções para quando os dados do catálogo de produtos não estão sendo sincronizados corretamente entre sua loja da Adobe Commerce e o serviço Live Search. Este artigo aborda como verificar o status da sincronização, identificar erros de sincronização e resolver problemas de sincronização de dados.
-- [[!DNL Live Search] a classificação do painel e dos resultados da pesquisa está incorreta](https://experienceleague.adobe.com/pt-br/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-dashboard-ranking-incorrect) - Resolve os problemas em que os resultados da pesquisa ou as métricas de desempenho exibidas no painel do Live Search não são exibidos conforme esperado. Este artigo explica como solucionar problemas de discrepâncias de classificação e inconsistências de dados do painel.
-- [[!DNL Live Search] as facetas não estão classificadas alfabeticamente](https://experienceleague.adobe.com/pt-br/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-facets-not-sorted) - Resolve o problema em que os valores das facetas aparecem em uma ordem inesperada em vez de alfabeticamente. Este artigo fornece etapas para configurar e corrigir o comportamento de classificação de facetas na loja.
-
-Se precisar de assistência adicional, contate o [suporte](https://experienceleague.adobe.com/pt-br/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide).
+Para obter soluções para problemas comuns do [!DNL Live Search], consulte [Solução de problemas [!DNL Live Search]](playbook.md).
