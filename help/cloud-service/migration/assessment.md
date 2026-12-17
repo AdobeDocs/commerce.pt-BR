@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 26c68c75f9b96aeef811b4310540cc34e602266f
 workflow-type: tm+mt
-source-wordcount: '2707'
+source-wordcount: '2869'
 ht-degree: 0%
 ---
 
@@ -72,6 +72,30 @@ Qualquer membro de sua organização IMS pode visualizar a avaliação compartil
 - Uma classificação de complexidade de migração (alta, Medium ou baixa) calculada a partir de métricas de previsão de riscos
 - Uma exibição priorizada do back-end de maior impacto e das áreas de loja que exigem planejamento de migração
 - Uma descrição de cada módulo personalizado, que você pode usar como entrada direta para as ferramentas de desenvolvedor de IA do Adobe
+
+## Solicitar uma avaliação de migração
+
+Para solicitar um relatório de avaliação de migração, preencha o formulário [Solicitação de Avaliação de Migração da Adobe Commerce](https://forms.cloud.microsoft/r/PA6H3FLbJw). [!DNL Commerce on Cloud Infrastructure] clientes devem fornecer sua ID do projeto na nuvem ao enviar o formulário.
+
+**Encontrar a ID do projeto na nuvem**
+
+[!DNL Adobe Commerce on Cloud Infrastructure] clientes devem fornecer sua [ID do projeto na nuvem](https://experienceleague.adobe.com/pt-br/docs/commerce-on-cloud/user-guide/project/overview#project-overview). [!DNL Adobe Commerce on-premises] clientes podem inserir `N/A`.
+
+1. Faça logon no [[!DNL Cloud Console]](https://console.adobecommerce.com).
+1. Select seu projeto da lista **[!UICONTROL All projects]**.
+1. Copie a ID de projeto de 13 caracteres listada ao lado da região.
+
+Você também pode executar o comando `magento-cloud project:list` para listar seus projetos.
+
+**Encontrar a ID da organização de IMS**
+
+A ID da organização IMS é opcional, mas ajuda a Adobe a associar o relatório de avaliação à sua organização.
+
+1. Entrar em [[!DNL Adobe Experience Cloud]](https://experience.adobe.com).
+1. Pressione **Ctrl+i** para abrir o modal Ferramentas de Perfil de Usuário.
+1. Na guia **[!UICONTROL User Information]**, copie o valor **[!UICONTROL Current Org ID]**.
+
+Os administradores também podem [encontrar a ID da organização](https://experienceleague.adobe.com/pt-br/docs/core-services/interface/administration/organizations#view-your-organization-id) na URL [[!DNL Adobe Admin Console]](https://adminconsole.adobe.com).
 
 ## Acessar a avaliação de migração
 
