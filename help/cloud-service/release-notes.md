@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
+source-git-commit: b0a506bd392994328eb77988beb49add93df482c
 workflow-type: tm+mt
-source-wordcount: '11742'
+source-wordcount: '12686'
 ht-degree: 0%
 ---
 # Notas de versão
@@ -82,7 +82,145 @@ Cada experiência de administrador tem seu próprio URL. Os links de instância 
 
 Saiba mais em [Administrador do Commerce na Experiência unificada da Adobe](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/start/admin/admin-unified-experience).
 
-## Dezembro de 2026 - versão #2 {#latest}
+## Janeiro de 2027 - versão #1 {#latest}
+
+[!BADGE Sandbox]{type=Caution tooltip="Os itens listados estão disponíveis atualmente apenas em ambientes de sandbox. A Adobe disponibiliza novas versões em ambientes de sandbox primeiro para fornecer tempo para testar alterações futuras antes que a versão esteja disponível em ambientes de produção."}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+Os itens a seguir foram lançados para ambientes de sandbox em 5 de janeiro de 2027.
+
+>[!BEGINSHADEBOX]
+
+
+### Adicione suas próprias chaves públicas para exibições de catálogo privado
+
+A nova página **[!UICONTROL Public Access Keys]** permite que você adicione sua própria chave pública e a atribua a uma exibição de catálogo, para que possa usar um par de chaves RSA gerado e gerenciado fora do Commerce para acessar [exibições de catálogo privado](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/setup/restricted-access-keys). <!-- COMOPT-2946 -->
+
+### Permitir produtos indisponíveis nas listas de desejos
+
+A nova configuração **[!UICONTROL Allow Out-of-Stock Products in Wish Lists]** permite que os compradores salvem produtos indisponíveis em suas listas de desejos sem mostrar produtos indisponíveis em outro lugar na loja. <!-- ACCS-2409 -->
+
+Para habilitar esta configuração, navegue até [!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Wish List] > [!UICONTROL General Options] e defina **[!UICONTROL Allow Out-of-Stock Products in Wish Lists]** como **Sim**.
+
+### Cancelar itens de pedido selecionados da loja
+
+A nova mutação do GraphQL `cancelOrderItems` permite que os clientes conectados cancelem os itens selecionados por conta própria: <!-- ACCS-2447 -->
+
+Esta mutação requer que você habilite o [cancelamento de pedido](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/stores-sales/shopper-tools/cancel-allow) para o armazenamento.
+
+### Criar faturas não pagas e registrar pagamentos externos
+
+Agora você pode criar uma fatura com o status **Pendente** sem capturar o pagamento e, em seguida, registrar o pagamento depois de recebê-la fora da Commerce. <!-- ACCS-2227 -->
+
+* Para criar uma fatura não paga, defina `deferred_payment` como `true` em uma solicitação `POST /V1/order/:orderId/invoice`. Esta configuração substitui `capture: true`.
+
+  ```json
+  {
+    "capture": true,
+    "arguments": {
+      "extension_attributes": {
+        "deferred_payment": true
+      }
+    }
+  }
+  ```
+
+* Depois de coletar o pagamento, envie uma solicitação `POST /V1/invoices/:invoiceId/capture` sem um valor. O Commerce registra o pagamento para o valor total da fatura e atualiza a fatura, o pedido e os totais de pagamento sem entrar em contato com um provedor de serviço de pagamento.
+
+### Identifique o usuário administrador para eventos de ordem
+
+As assinaturas de evento agora podem incluir o nome de usuário e email do usuário Administrador que fez uma alteração. Use `context_admin_user.get_username` e `context_admin_user.get_email` como fontes de [campo de contexto](https://developer.adobe.com/commerce/extensibility/events/context-fields), por exemplo, em assinaturas `observer.sales_order_save_after` e `observer.sales_order_status_history_save_after`. <!-- ACCS-1889 -->
+
+### Recuperar cadeias de edição de pedidos por meio do GraphQL
+
+A consulta do GraphQL `customer.order_chains` retorna as cadeias de edição de pedidos de um cliente. Uma cadeia é um pedido original e cada pedido editado a partir dele. <!-- ACCS-2226 -->
+
+`OrderChain` contém o seguinte:
+
+* `anchor_number`, `order_count` e `order_numbers` identificam a ordem original e listam as ordens na cadeia.
+* `items` consolida os itens de linha em cada ordem na cadeia, com as quantidades solicitadas, faturadas, remetidas e reembolsadas. <!-- ACCS-2248 -->
+* `current_order_number` e `current_order` retornam a ordem mais recente na cadeia, `original_order` retorna a ordem original e `orders` retorna cada ordem na cadeia, a mais antiga primeiro. <!-- ACCS-2318 -->
+* `totals` retorna os totais de vendas agregados em cada ordem na cadeia. <!-- ACCS-2226 -->
+
+Para usuários da empresa B2B, `order_chains` e `chain_totals` seguem as mesmas regras de visibilidade de ordem da empresa que a consulta `customer.orders`. <!-- ACCS-2318, ACCS-2362 -->
+
+>[!IMPORTANT]
+>
+>Esse recurso está desativado por padrão. Para ativá-lo, entre em contato com o Gerente de sucesso do cliente da Adobe Commerce ou crie um tíquete de suporte.
+
+### Salvar o Outro motivo de devolução por meio do REST
+
+Os pontos de extremidade REST `POST /V1/returns` e `PUT /V1/returns/:id` agora aceitam e retornam `reason_other` em itens de retorno. Este campo armazena o texto que explica o retorno quando o motivo do item é **Outro**. <!-- ACCS-2348 -->
+
+### Envie os compradores para a página de logon correta dos agentes de IA
+
+O [!DNL Commerce Shopper MCP Server] agora recebe a URL de entrada de cada exibição de loja, portanto, os agentes de IA enviam os compradores para a página de entrada do site onde sua conta existe. Consulte [Definir as configurações da vitrine eletrônica](/help/shopper-mcp/authentication.md#storefront-settings). <!-- AGENTCOM-2780 -->
+
+### Definir quantidades definidas pelo usuário para as opções de conjunto de caixas de seleção e de seleção múltipla
+
+No [!DNL Commerce Admin], agora você pode selecionar **[!UICONTROL User Defined]** para seleções nas opções de conjunto **[!UICONTROL Checkbox]** e **[!UICONTROL Multiple Select]**. Os compradores podem então definir a quantidade de cada produto selecionado quando adicionam o pacote ao carrinho com a mutação do GraphQL `addProductsToCart`. <!-- ACCS-2500 -->
+
+>[!IMPORTANT]
+>
+>Esse recurso está desativado por padrão. Para ativá-lo, entre em contato com o Gerente de sucesso do cliente da Adobe Commerce ou crie um tíquete de suporte.
+
+### Mostrar atributos personalizados do memorando de crédito em grades de administração
+
+[!DNL Admin UI SDK] aplicativos agora podem usar [colunas da grade de atributo personalizado do memorando de crédito](https://developer.adobe.com/commerce/extensibility/admin-ui-sdk/extension-points/v2/credit-memo/custom-attribute-grid-columns) para mostrar atributos personalizados do memorando de crédito na grade do memorando de crédito. <!-- ACCS-2157 -->
+
+A filtragem dessas colunas requer a filtragem de atributos personalizados de memorando de crédito, que está desabilitada por padrão. Para ativá-lo, entre em contato com o Gerente de sucesso do cliente da Adobe Commerce ou crie um tíquete de suporte.
+
+### Assinar eventos de assinatura do informativo
+
+Agora você pode assinar o evento `observer.newsletter_subscriber_save_after` para receber alterações de assinante do boletim informativo. A carga do evento inclui `subscriber_id`, `store_id`, `customer_id`, `subscriber_email`, `subscriber_status` e `change_status_at`. <!-- ACCS-2186 -->
+
+Os valores confidenciais nas cargas do evento, como senhas e tokens, são [mascarados](https://developer.adobe.com/commerce/extensibility/events/module-development#mask-sensitive-data-in-event-payloads) da mesma forma que em [!DNL Adobe Commerce] na infraestrutura de nuvem e no local.
+
+### Alternar a moeda do carrinho para pedidos de Admin
+
+O novo ponto de extremidade REST do Administrador `PUT /V1/carts/:cartId/currency` alterna um carrinho para outra moeda permitida para seu armazenamento, como o seletor de moeda na página de Administrador **[!UICONTROL Create New Order]**. <!-- ACCS-2316 -->
+
+```json
+{
+  "currencyCode": "EUR"
+}
+```
+
+### Atualizar atributos personalizados do item da ordem
+
+O novo ponto de extremidade REST `POST /V1/orders/items/:itemId/customAttributes` adiciona, atualiza ou remove atributos personalizados de um item de pedido existente. <!-- ACCS-2304 -->
+
+* Enviar os atributos em uma matriz `customAttributes`. Os atributos são correspondidos por `attribute_code`, e os atributos que não estão na solicitação são mantidos.
+* Envie um valor vazio para remover um atributo.
+
+### Melhorias e correções de erros
+
+Os seguintes aprimoramentos, otimizações e correções de erros selecionados estão incluídos nesta versão:
+
+* O tipo de GraphQL `ProductReview` agora inclui `product_sku`, `product_name` e `product_url_key`. <!-- ACCS-2291 -->
+
+* As mutações do GraphQL `subscribeProductAlertStock` e `subscribeProductAlertPrice` agora retornam um erro quando os alertas de preço ou de back-in-stock estão desabilitados para o armazenamento. <!-- ACCS-2450 -->
+
+* Melhora no desempenho das consultas de pedidos do GraphQL, como `customer.orders` e `guestOrder`, que retornam muitos pedidos ou itens. <!-- ACCS-2531 -->
+
+* Correção de um problema ao salvar nomes de exibição de site, loja e loja que contêm caracteres especiais. <!-- ACCS-2558 -->
+
+* Adicionar um produto ao carrinho por meio da REST API agora falha quando o produto não está atribuído a nenhum site.
+
+* Correção de um problema em que a alteração da categoria raiz de um armazenamento retornava um erro. <!-- PR #2196 (no ticket) -->
+
+* Correção de um problema em que não era possível salvar um produto de pacote com muitas opções e seleções. <!-- ACCS-2553 -->
+
+* Correção de um problema em que a exclusão de um produto configurável poderia deixar carrinhos com itens ocultos e quantidades e totais incorretos, bloqueando o check-out. <!-- ACCS-2585, AC-20513 -->
+
+* Foi aprimorada a exclusão de um produto que está em cotações negociáveis. <!-- ACCS-2585, AC-20514 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## Dezembro de 2026 - versão #2
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
