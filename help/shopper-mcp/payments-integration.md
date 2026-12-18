@@ -4,9 +4,9 @@ description: Aceite [!DNL Google Pay] por meio do Servidor MCP do Comprador com 
 role: Admin, Developer
 feature: Storefront, Integration, Payments
 recommendations: noCatalog
-source-git-commit: 8aa7320ff8a7c2c626f7e842ed21c2fd7caf0574
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '438'
 ht-degree: 0%
 ---
 
@@ -16,7 +16,7 @@ Os compradores podem pagar com [!DNL Google Pay] em uma interface da Web ou de c
 
 >[!NOTE]
 >
->As ferramentas de check-out e pagamento estão em [acesso antecipado](early-access.md). O [!DNL Google Pay] pelo Servidor MCP do Shopper está disponível para [!DNL Adobe Commerce] na infraestrutura de nuvem ou no local e [!DNL Adobe Commerce as a Cloud Service].
+>As ferramentas de check-out e pagamento estão em [acesso antecipado](early-access.md). O [!DNL Google Pay] pelo Servidor MCP do Comprador está disponível para [!DNL Adobe Commerce] na infraestrutura em nuvem ou no local e [!DNL Adobe Commerce as a Cloud Service], somente na América do Norte (NA), União Europeia (UE), Reino Unido (RU), Cingapura (SG) e Austrália (AU). Ainda não está disponível na Índia (IN) e no Japão (JP).
 
 ## Pré-requisitos {#prerequisites}
 

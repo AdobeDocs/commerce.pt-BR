@@ -6,7 +6,7 @@ feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
   - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce on Prem
+    internal-label: Commerce
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 62592cc7a81ed0c52f9b675f069a1401e60645d6
+source-git-commit: 006b1c7eca1622f6e8eb4695a8df175de262fa99
 workflow-type: tm+mt
-source-wordcount: '660'
-ht-degree: 1%
+source-wordcount: '725'
+ht-degree: 0%
 ---
 
 # Visão geral do servidor MCP do consumidor
@@ -60,7 +60,7 @@ Para obter as ferramentas e dependências por trás de cada cenário, consulte a
 
 O vídeo a seguir mostra um assistente de demonstração de compras que usa o servidor MCP do Shopper para reunir a descoberta de produtos, o gerenciamento de carrinho e a finalização em uma única conversa.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492318?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/3492285)
 
 ## Disponibilidade por implantação {#availability}
 
@@ -77,9 +77,11 @@ A disponibilidade da ferramenta também depende da ativação de recursos e da c
 
 | Implantação | Regiões com suporte | Outras regiões |
 | --- | --- | --- |
-| [!DNL Adobe Commerce as a Cloud Service] | América do Norte (NA) e União Europeia (UE) | Em breve |
-| [!DNL Adobe Commerce Optimizer] | América do Norte (NA) e União Europeia (UE) | Em breve |
+| [!DNL Adobe Commerce as a Cloud Service] | América do Norte (NA), União Europeia (UE), Austrália (AU), Reino Unido (UK), Singapura (SG), Índia (IN) e Japão (JP) | Em breve |
+| [!DNL Adobe Commerce Optimizer] | América do Norte (NA), União Europeia (UE), Austrália (AU), Reino Unido (UK), Singapura (SG), Índia (IN) e Japão (JP) | Em breve |
 | [!DNL Adobe Commerce] na infraestrutura em nuvem ou no local | América do Norte (NA) | Todas as regiões fazem rota para a América do Norte |
+
+Ferramentas de pagamento e check-out estão disponíveis para acesso antecipado apenas na América do Norte (NA), União Europeia (UE), Reino Unido (Reino Unido), Cingapura (SG) e Austrália (AU). Ainda não estão disponíveis na Índia (IN) e no Japão (JP), inclusive para acesso antecipado. Consulte [Acesso antecipado](early-access.md#regions).
 
 ## Introdução {#get-started}
 

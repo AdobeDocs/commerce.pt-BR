@@ -4,9 +4,9 @@ description: Conecte um cliente MCP ao servidor MCP do consumidor identificando 
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '710'
+source-wordcount: '823'
 ht-degree: 1%
 ---
 
@@ -42,6 +42,31 @@ Use o endpoint atribuído ao seu locatário e ambiente. Os padrões a seguir sã
 | [!DNL Adobe Commerce as a Cloud Service] (`<cell-id>` é sua região, como `na1`) | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] (produção) | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] (sandbox) | `https://commerce-storefront-sandbox.adobe.io/mcp` |
+
+### Endpoints por região e ambiente {#endpoints}
+
+[!DNL Adobe Commerce as a Cloud Service] e [!DNL Adobe Commerce Optimizer] usam os seguintes pontos de extremidade do Registro MCP e do Servidor de Autenticação MCP para autenticação do comprador. Para o endpoint do servidor MCP do consumidor, consulte a tabela nesta etapa.
+
+| Serviço | Produção | Sandbox |
+| --- | --- | --- |
+| API GraphQL do registro MCP | `https://<region>1.api.commerce.adobe.com/mcp-registry/api/graphql`, onde `<region>` é o código de duas letras da sua região. Consulte [pontos de extremidade do Registro MCP por região](#registry-endpoints). | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Retorno de chamada do Servidor de Autenticação MCP | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+
+Os ambientes de sandbox estão disponíveis apenas na América do Norte (NA), portanto, todas as regiões usam os endpoints de sandbox da América do Norte.
+
+#### Endpoints do Registro MCP por região {#registry-endpoints}
+
+Use o endpoint de produção para a região do seu locatário:
+
+| Região | API GraphQL do registro de MCP de produção |
+| --- | --- |
+| América do Norte (NA) | `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| União Europeia (UE) | `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Reino Unido (UK) | `https://uk1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Singapura (SG) | `https://sg1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Austrália (AU) | `https://au1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Índia (IN) | `https://in1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Japão (JP) | `https://jp1.api.commerce.adobe.com/mcp-registry/api/graphql` |
 
 ## Etapa 3: coletar os valores do cabeçalho {#headers}
 
