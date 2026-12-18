@@ -4,9 +4,9 @@ description: Revise a descoberta do produto, o gerenciamento do carrinho e as fe
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f67470cdd954f660eb4cb0b6e591aff2a88206dc
+source-git-commit: afadc9ce864a922e23ec7931137ee6442e2d87e5
 workflow-type: tm+mt
-source-wordcount: '966'
+source-wordcount: '997'
 ht-degree: 0%
 ---
 
@@ -48,7 +48,7 @@ Para locatários com um cliente OAuth 2.0 no Registro MCP, envie `X-Agent-ID`, `
 
 ## Check-out e pagamento {#checkout}
 
-As ferramentas de check-out e pagamento estão em [acesso antecipado](early-access.md).
+Ferramentas de check-out e pagamento estão disponíveis para [acesso antecipado](early-access.md) somente na América do Norte (NA), União Europeia (UE), Reino Unido (Reino Unido), Cingapura (SG) e Austrália (AU). Eles ainda não estão disponíveis na Índia (IN) e no Japão (JP). Consulte [Disponibilidade regional](early-access.md#regions).
 
 | Ferramenta | Finalidade | Dependência ou observação |
 | --- | --- | --- |

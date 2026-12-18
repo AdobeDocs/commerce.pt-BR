@@ -5,14 +5,12 @@ role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
-  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce on Prem
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
     internal-label: Commerce as a Cloud Service
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
 feature_v2:
   - id: cc04bd17-78d5-5120-8c3d-1b8a57e49280
     internal-label: Integration
@@ -24,12 +22,12 @@ role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
 topic_v2:
-  - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 62592cc7a81ed0c52f9b675f069a1401e60645d6
+source-git-commit: 31b164dfe08ba149201092333671a3cb65946398
 workflow-type: tm+mt
-source-wordcount: '660'
-ht-degree: 1%
+source-wordcount: '725'
+ht-degree: 0%
 ---
 
 # Visão geral do servidor MCP do consumidor
@@ -77,9 +75,11 @@ A disponibilidade da ferramenta também depende da ativação de recursos e da c
 
 | Implantação | Regiões com suporte | Outras regiões |
 | --- | --- | --- |
-| [!DNL Adobe Commerce as a Cloud Service] | América do Norte (NA) e União Europeia (UE) | Em breve |
-| [!DNL Adobe Commerce Optimizer] | América do Norte (NA) e União Europeia (UE) | Em breve |
+| [!DNL Adobe Commerce as a Cloud Service] | América do Norte (NA), União Europeia (UE), Austrália (AU), Reino Unido (UK), Singapura (SG), Índia (IN) e Japão (JP) | Em breve |
+| [!DNL Adobe Commerce Optimizer] | América do Norte (NA), União Europeia (UE), Austrália (AU), Reino Unido (UK), Singapura (SG), Índia (IN) e Japão (JP) | Em breve |
 | [!DNL Adobe Commerce] na infraestrutura em nuvem ou no local | América do Norte (NA) | Todas as regiões fazem rota para a América do Norte |
+
+Ferramentas de pagamento e check-out estão disponíveis para acesso antecipado apenas na América do Norte (NA), União Europeia (UE), Reino Unido (Reino Unido), Cingapura (SG) e Austrália (AU). Ainda não estão disponíveis na Índia (IN) e no Japão (JP), inclusive para acesso antecipado. Consulte [Acesso antecipado](early-access.md#regions).
 
 ## Introdução {#get-started}
 

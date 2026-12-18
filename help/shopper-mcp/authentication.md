@@ -4,9 +4,9 @@ description: Permitir que os compradores entrem na conta [!DNL Adobe Commerce] d
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1591'
 ht-degree: 3%
 ---
 
@@ -177,7 +177,7 @@ Para aplicar atualizações depois de adicionar ou alterar os modos de exibiçã
 
 Para desativar o MCP do consumidor, clique em **[!UICONTROL Deactivate]**.  A desativação não remove seu armazenamento do registro.
 
-O ambiente do Commerce Services Connector determina o registro: as chaves de produção são publicadas na produção e as chaves de sandbox são publicadas na sandbox.
+O ambiente do Commerce Services Connector determina o registro: as chaves de produção são publicadas na produção e as chaves de sandbox são publicadas na sandbox. Para os pontos de extremidade do Registro, consulte [Pontos de extremidade por região e ambiente](connect.md#endpoints).
 
 ## Etapa 5: verificar a configuração {#verify}
 
