@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 3968a572a628342334fe760526e81ab089b86904
+source-git-commit: f8b9f3f5798a3d5068b9f0e8ca3df78d7f677893
 workflow-type: tm+mt
-source-wordcount: '1960'
+source-wordcount: '2030'
 ht-degree: 0%
 ---
 # Notas de versão
@@ -37,7 +37,19 @@ As notas de versão a seguir contêm atualizações para [!DNL Adobe Commerce Op
 * Novos recursos e melhorias no [[!DNL Adobe Commerce Optimizer Studio]](overview.md#quick-tour).
 * Atualizações da [API REST de assimilação de dados](https://developer.adobe.com/commerce/services/reference/rest/) e da [API GraphQL para recuperação de dados de catálogo da loja](https://developer.adobe.com/commerce/services/reference/graphql/).
 
-  {{aco-api-updates-and-dropins}}
+{{aco-api-updates-and-dropins}}
+
+## Dezembro de 2026
+
+>[!BEGINSHADEBOX]
+
+_22 de dezembro de 2026_
+
+![Novo](../assets/new.svg) **Consultar tipos de dados de atributo de produto**—A API GraphQL do Serviço de Catálogo para CCDM agora inclui um campo `dataType` (`String`) no tipo `ProductViewAttribute`, para que os consumidores de vitrine possam identificar um tipo de dados armazenado dos atributos e escolher como analisar e formatar seus valores. O tipo não é inferido a partir do valor do atributo. O campo retorna `UNKNOWN_DATA_TYPE` quando os metadados do tipo estão ausentes ou são desconhecidos, portanto, inclua um fallback no código. <!--DATA-7208-->
+
+{{aco-release}}
+
+>[!ENDSHADEBOX]
 
 ## Novembro de 2026
 

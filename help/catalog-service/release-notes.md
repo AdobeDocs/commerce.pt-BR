@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 672e67ef99d52c942013a880ecfec0da31e76756
+source-git-commit: 8b963387fd56464fe0f8a87ccff3e3f0151d6338
 workflow-type: tm+mt
-source-wordcount: '3191'
+source-wordcount: '3281'
 ht-degree: 0%
 ---
 # Notas de versão do [!DNL Commerce Storefront Catalog Service]
@@ -61,6 +61,13 @@ As atualizações são categorizadas por tipo:
 O suporte é fornecido para a versão mais recente. As notas de versão para versões mais antigas estão incluídas para referência.
 
 ## Serviço de Catálogo da Loja
+
+### Dezembro de 2026
+
+**Data de lançamento**: 22 de dezembro de 2026
+
+![Novo](../assets/new.svg) **Novo campo `dataType`** — A API GraphQL do Serviço de Catálogo agora inclui um campo `dataType` (`String`) no tipo `ProductViewAttribute`, para que os consumidores de vitrine possam identificar o tipo de dados armazenado de um atributo ao renderizar atributos do produto. O campo retorna `UNKNOWN_DATA_TYPE` quando os metadados do tipo estão ausentes ou são desconhecidos, em vez de deduzir o tipo do valor do atributo. Para o Adobe Commerce na infraestrutura em nuvem (PaaS), o campo está disponível, mas a assimilação de dados ainda não preenche os metadados de tipo, portanto, os consumidores devem esperar `UNKNOWN_DATA_TYPE`. O retorno dos tipos de dados armazenados depende da assimilação de dados para preencher esses metadados.<!--DATA-7208-->
+
 
 ### Agosto de 2026
 

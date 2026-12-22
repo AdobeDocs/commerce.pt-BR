@@ -37,9 +37,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 012ab087be50faf10a24cae58a9adc4b46ef7a08
 workflow-type: tm+mt
-source-wordcount: '646'
+source-wordcount: '703'
 ht-degree: 0%
 ---
 
@@ -51,11 +51,11 @@ Esta página descreve comportamentos que você pode observar ao trabalhar com o 
 
 **Problema:** A página **[!UICONTROL Data Feed Sync Status]** relata uma sincronização bem-sucedida, mas os produtos, preços, etc., não estão aparecendo conforme esperado em [!DNL Adobe Commerce Optimizer].
 
-**Causa:** Um status de feed bem-sucedido significa que os dados foram aceitos pelo ponto de extremidade de assimilação, mas não que ele concluiu a propagação por [!DNL Adobe Commerce Optimizer]. A propagação pode levar vários minutos após a assimilação.
+**Causa:** Um status de feed bem-sucedido significa que os dados foram aceitos pelo ponto de extremidade de assimilação, mas não que ele concluiu a propagação para [!DNL Adobe Commerce Optimizer]. As consultas não armazenadas em cache normalmente refletem atualizações em 3 minutos. As alterações veiculadas por meio de uma vitrine ou cache CDN podem levar até 20 minutos para serem exibidas.
 
 **Solução:**
 
-- Aguarde alguns minutos e atualize a exibição [!DNL Adobe Commerce Optimizer].
+- Aguarde até 20 minutos para propagação e para qualquer vitrine ou cache CDN atualizar, em seguida, recarregue a exibição [!DNL Adobe Commerce Optimizer]. As consultas não armazenadas em cache normalmente são atualizadas em 3 minutos. Se os dados ainda estiverem ausentes após 20 minutos, continue com as verificações abaixo e abra um tíquete de suporte se não for resolvido.
 - Confirme se a ID do locatário configurada no [!DNL Adobe Commerce] corresponde ao ambiente do [!DNL Commerce Optimizer] que você está verificando.
 - Verifique se a [origem do catálogo](../../optimizer/setup/catalog-sources.md) (código de exibição de armazenamento) ou catálogo de preços correto está selecionado em [!DNL Commerce Optimizer].
 
